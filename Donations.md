@@ -4,4 +4,4 @@ Many users have asked for the ability to make additional donations to the develo
 
 Your contributions are graciously appreciated, and will help fuel the motivation that triggered this project in the first place. Thank you!
 
-<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top"><input name="cmd" type="hidden" value="_s-xclick"><br><input name="hosted_button_id" type="hidden" value="A4V8QCF4QHU4C"><br><input alt="PayPal - The safer, easier way to pay online!" name="submit" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" type="image"><br><img src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" alt="" width="1" height="1" border="0"></form>
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A4V8QCF4QHU4C)
