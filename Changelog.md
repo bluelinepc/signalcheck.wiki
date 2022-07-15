@@ -259,6 +259,10 @@ _Beta 4.711b (5/22/2022):_
 <li>Resolved issue with screen padding not working with GSM-based connections. (Pro)</li>
 </ul>
 
+### Older releases
+<details>
+  <summary>Click to expand</summary>
+
 ### Version 4.551 (Released 12/1/2019)
 <ul>
 <li>Resolved issue with missing data on Android 10 devices.</li>
@@ -326,11 +330,6 @@ _Beta 4.711b (5/22/2022):_
 <li>Resolved issue with missing provider database on Android 9.0 devices.</li>
 <li>Resolved issue with missing WCDMA data on newer devices.</li>
 </ul>
-
-### Older releases
-<details>
-  <summary>Click to expand</summary>
-
 <p><span style="text-decoration: underline;"><strong>Version 4.51 (Released 12/30/2018):</strong></span></p>
 <ul>
 <li>Added additional indicators for AT&amp;T LTE band 14 FirstNet cells.</li>
