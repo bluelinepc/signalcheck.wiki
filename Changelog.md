@@ -193,21 +193,21 @@ _Beta 4.711b (5/22/2022):_
 
 ### Version 4.61 (Released 4/20/2020)
 <ul>
-<li><span style="color: #000000;">Resolved force closes with Location Service on devices using non-Latin characters. (Pro)</span></li>
-<li><span style="color: #000000;">Resolved internal exception with multi-thread permission requests.</span></li>
+<li>Resolved force closes with Location Service on devices using non-Latin characters. (Pro)</li>
+<li>Resolved internal exception with multi-thread permission requests.</li>
 <li>Resolved issue with log import/export features not working on some Android 10 devices. (Pro)</li>
-<li><span style="color: #000000;">Resolved issue with out-of-memory errors.</span></li>
+<li>Resolved issue with out-of-memory errors.</li>
 <li>Resolved issue with stale LTE data on some Android 10 devices.</li>
 <li>Rolled back target API to Android 9.</li>
-<li><span style="color: #000000;">Updated external permissions library.</span></li>
+<li>Updated external permissions library.</li>
 <li>Updated external root functionality library. (Pro)</li>
 </ul>
 
-### VersionVersion 4.59 (Released 4/1/2020)
+### Version 4.59 (Released 4/1/2020)
 <ul>
-<li><span style="color: #000000;">Added limited 5G-NR info display [BETA].</span></li>
-<li><span style="color: #000000;">Added option to resolve stale LTE data on pre-Android 10 devices.</span></li>
-<li><del><span style="color: #000000;">Resolved issue with stale LTE data on some Android 10 devices.</span></del></li>
+<li>Added limited 5G-NR info display [BETA].</li>
+<li>Added option to resolve stale LTE data on pre-Android 10 devices.</li>
+<li><del>Resolved issue with stale LTE data on some Android 10 devices.</del></li>
 </ul>
 
 ### Version 4.58 (Released 2/24/2020)
