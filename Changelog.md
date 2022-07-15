@@ -263,12 +263,12 @@ _Beta 4.711b (5/22/2022):_
 <details>
   <summary>Click to expand</summary>
 
-### Version 4.551 (Released 12/1/2019)
+**Version 4.551 (Released 12/1/2019)**
 <ul>
 <li>Resolved issue with missing data on Android 10 devices.</li>
 </ul>
 
-### Version 4.55 (Released 11/29/2019)
+**Version 4.55 (Released 11/29/2019)**
 <ul>
 <li>Added limited recognition of 802.11ax Wi-Fi connections.</li>
 <li>Added option to add padding to the left and right borders of the main screen. (Pro)</li>
@@ -281,7 +281,7 @@ _Beta 4.711b (5/22/2022):_
 <li>Resolved issue with missing WCDMA data on certain devices.</li>
 </ul>
 
-### Version 4.54 (Released 7/12/2019)
+**Version 4.54 (Released 7/12/2019)**
 <ul>
 <li>Added in-app purchase functionality for voluntary contributions.</li>
 <li>Changed imperial LTE TA distance units to display miles instead of feet.</li>
@@ -291,7 +291,7 @@ _Beta 4.711b (5/22/2022):_
 <li>Resolved various force closes related to starting and exiting the app.</li>
 </ul>
 
-### Version 4.532 (Released 6/5/2019)
+**Version 4.532 (Released 6/5/2019)**
 <ul>
 <li>Added ability to look up network registrant by clicking on IP address. (Pro)</li>
 <li>Added additional information to Logger Statistics screen. (Pro)</li>
@@ -309,7 +309,7 @@ _Beta 4.711b (5/22/2022):_
 <li>Updated help screen.</li>
 </ul>
 
-### Version 4.52 (Released 4/18/2019)
+**Version 4.52 (Released 4/18/2019)**
 <ul>
 <li>Added FirstNet PLMN ID.</li>
 <li>Added indicator for Sprint LTE band 41 small cells that also may appear as Mini-Macro.</li>
