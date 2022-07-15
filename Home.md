@@ -4,7 +4,7 @@ SignalCheck allows users to check the true signal strength and details about the
 
 Special thanks to S4GRU for their tremendous support of SignalCheck from the beginning! Visit https://www.s4gru.com/ for discussions about T-Mobile network upgrades, as well as talk about devices and other mobile networks. There is a lengthy SignalCheck forum discussion thread as well.
 
-SignalCheck will display all available information the device is reporting, including details about NR and LTE connections. SignalCheck was one of the first (if not THE first) Android apps to provide detailed LTE information to users. NR and LTE band and frequency information is available on compatible Android 7+ devices. LTE band information is also available on older devices connected to major US providers. Root access adds LTE frequency info on older devices.
+SignalCheck will display all available information the device is reporting, including details about NR and LTE connections. SignalCheck was one of the first (if not THE first) Android apps to provide detailed LTE information to users. NR and LTE band and frequency information is available on compatible Android 7+ devices. LTE band information is also available on older devices connected to major US providers.
 
 SignalCheck also displays the current connection type along with the carrier name for each connection, even while roaming.
 
