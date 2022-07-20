@@ -1,3 +1,0 @@
-# Contact
-
-support @ signalcheck . app
