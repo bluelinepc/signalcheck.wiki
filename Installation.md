@@ -1,1 +1,1 @@
-SignalCheck Pro is a mobile app for Android devices. To install, [visit Google Play](https://play.google.com/store/apps/details?id=com.blueline.signalcheck).
+SignalCheck Pro is a mobile app for Android devices. To install, [visit Google Play](https://play.google.com/store/apps/details?id=com.blueline.signalcheck). If you have difficulty installing or purchasing, please contact Google Play Support.
