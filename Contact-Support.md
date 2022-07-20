@@ -1,0 +1,5 @@
+Before reaching out with a question, check the [Issues](https://github.com/bluelinepc/signalcheck/issues) tab to see if perhaps it was already reported. If you have a bug to report or a feature to request, opening a new Issue would be best.
+
+Browse the [SignalCheck wiki](https://github.com/bluelinepc/signalcheck/wiki) to see if your question is already answered there.
+
+Feel free to [send an e-mail](mailto:support@signalcheck.app) if you still need assistance.
