@@ -1,5 +1,3 @@
-# Permissions
-
 Most Android applications require users to grant some permissions in order to function properly, and SignalCheck is no exception. SignalCheck only requests what is absolutely needed; in the interest of transparency and maintaining user trust, listed below is every permission that SignalCheck requests, and the rationale for doing so. Newer versions of Android “group” several permissions together, but SignalCheck does not access anything outside of what is listed below. Click on a particular permission to see the definition from the Android Developer Reference.
 
 _[ACCESS_BACKGROUND_LOCATION](https://developer.android.com/reference/android/Manifest.permission.html#ACCESS_BACKGROUND_LOCATION),_
