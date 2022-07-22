@@ -1,5 +1,6 @@
-This privacy policy governs your use of the software application SignalCheck (“Application”) for mobile devices that was created by Blue Line Computing. The Application is designed to display detailed technical information about the current network connection(s) on a mobile device.
+# Privacy Policy
 
+This privacy policy governs your use of the software application SignalCheck (“Application”) for mobile devices that was created by Blue Line Computing. The Application is designed to display detailed technical information about the current network connection(s) on a mobile device.
 
 
 ## What information does the Application obtain and how is it used?
@@ -7,8 +8,6 @@ This privacy policy governs your use of the software application SignalCheck (�
 ### User Provided Information
 
 When you use the Application, you may choose to provide contact information when manually submitting a diagnostic report for the purposes of technical support and debugging.
-
-
 
 ### Automatically Collected Information
 
