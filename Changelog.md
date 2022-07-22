@@ -8,6 +8,7 @@ _Current alpha_
 * Added new data column for web uploads.
 * Disabled beta option to display pending web entries on main screen due to crashes.
 * Improved accuracy of LTE TA correction option.
+* Improved app stability and reduced ANRs.
 * Removed RSRP filter for web uploads.
 * Updated numerous libraries.
 
