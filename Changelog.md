@@ -6,7 +6,7 @@ These releases are limited to a small group of selected users.
 
 _Current alpha_
 * Added new data column for web uploads.
-* Disabled beta option to display pending web entries on main screen due to crashes.\
+* Disabled beta option to display pending web entries on main screen due to crashes.
 * Improved accuracy of LTE TA correction option.
 * Removed RSRP filter for web uploads.
 * Updated numerous libraries.
