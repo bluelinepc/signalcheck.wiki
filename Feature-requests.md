@@ -1,4 +1,4 @@
-Here is a list of suggestions that are planned for SignalCheck in the future.. this list is roughly prioritized, with the more important suggestions near the top. New features are always being added; some may take longer due to complexity.
+Here is a list of suggestions that are planned for SignalCheck in the future.. this list is roughly prioritized, with the more important suggestions near the top. New features are always being added; some may take longer due to complexity. Feature requests will eventually be transitioned to [the Issues tab](https://github.com/bluelinepc/signalcheck/issues); please submit new requests on that page.
 
 * Dual SIM support
 * Mapping site locations
