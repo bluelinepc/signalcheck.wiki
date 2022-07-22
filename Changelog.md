@@ -5,7 +5,7 @@
 These releases are limited to a small group of selected users.
 
 _Current alpha_
-* Added new data column for web uploads.
+* Added carrier aggregation data to trail logs and web uploads.
 * Disabled beta option to display pending web entries on main screen due to crashes.
 * Improved accuracy of LTE TA correction option.
 * Improved app stability and reduced ANRs.
