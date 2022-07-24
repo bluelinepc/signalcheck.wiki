@@ -10,6 +10,7 @@ _Current alpha_
 * Improved accuracy of LTE TA correction option.
 * Improved app stability and reduced ANRs.
 * Removed RSRP filter for web uploads.
+* Resolved issue with T-Mobile n41 improperly identified on some Samsung devices.
 * Updated numerous libraries.
 
 _Beta 4.712b (5/23/2022):_
