@@ -5,12 +5,13 @@
 These releases are limited to a small group of selected users.
 
 _Current alpha_
-* Added carrier aggregation data to trail logs and web uploads.
+* Added carrier aggregation info and cell bandwidth to trail logs and web uploads.
+* Added accent color for Dish Wireless.
 * Improved accuracy of LTE TA correction option.
 * Improved app stability and reduced ANRs.
 * Optimized method to display pending web entries on main screen.
 * Removed RSRP filter for web uploads.
-* Resolved issue with T-Mobile n41 improperly identified on some Samsung devices.
+* Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.
 * Updated numerous libraries.
 * Updated provider database.
 
