@@ -5,7 +5,10 @@
 These releases are limited to a small group of selected users.
 
 _Current alpha_
-* Added carrier aggregation info and cell bandwidth to trail logs and web uploads.
+* Work in progress..
+
+_Beta 4.713b (7/27/2022):_
+* Added carrier aggregation info to trail logs and web uploads.
 * Added accent color for Dish Wireless.
 * Improved accuracy of LTE TA correction option.
 * Improved app stability and reduced ANRs.
