@@ -5,7 +5,9 @@
 These releases are limited to a small group of selected users.
 
 _Current alpha_
-* Work in progress..
+* Resolved issue with T-Mobile MVNO n41 being improperly identified on some Samsung devices.
+* Updated numerous libraries.
+* Updated target API to Android 13.
 
 _Beta 4.713b (7/27/2022):_
 * Added carrier aggregation info to trail logs and web uploads.
