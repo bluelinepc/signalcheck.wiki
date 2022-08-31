@@ -9,7 +9,7 @@ _Current alpha_
 
 _Beta 4.714b (8/29/2022):_
 * Resolved issue with NR neighbor cells being improperly displayed as LTE band 252.
-* Resolved issue with T-Mobile MVNO n41 being improperly identified on some Samsung devices.
+* ~~Resolved issue with T-Mobile MVNO n41 being improperly identified on some Samsung devices.~~
 * Updated numerous libraries.
 * Updated target API to Android 13.
 
@@ -20,7 +20,7 @@ _Beta 4.713b (7/27/2022):_
 * Improved app stability and reduced ANRs.
 * Optimized method to display pending web entries on main screen.
 * Removed RSRP filter for web uploads.
-* Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.
+* ~~Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.~~
 * Updated numerous libraries.
 * Updated provider database.
 
