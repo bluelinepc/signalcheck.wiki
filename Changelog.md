@@ -8,6 +8,7 @@ _Current alpha_
 * Work in progress...
 
 _Beta 4.715b (10/10/2022):_
+* Added Wi-Fi 6E support.
 * Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.
 * Updated numerous libraries.
 * Updated source/target compatibility to Java 11.
