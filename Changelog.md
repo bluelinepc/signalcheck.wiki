@@ -7,6 +7,11 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress...
 
+_Beta 4.715b (10/10/2022):_
+* Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.
+* Updated numerous libraries.
+* Updated source/target compatibility to Java 11.
+
 _Beta 4.714b (8/29/2022):_
 * Resolved issue with NR neighbor cells being improperly displayed as LTE band 252.
 * ~~Resolved issue with T-Mobile MVNO n41 being improperly identified on some Samsung devices.~~
