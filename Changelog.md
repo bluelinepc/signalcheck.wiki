@@ -5,11 +5,11 @@
 These releases are limited to a small group of selected users.
 
 _Current alpha_
-* Work in progress...
+* Added Wi-Fi 5/6/7 labels and improved Wi-Fi connection identification on Android 11+ devices.
 
 _Beta 4.715b (10/10/2022):_
 * Added Wi-Fi 6E support.
-* Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.
+* ~~Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.~~
 * Updated numerous libraries.
 * Updated source/target compatibility to Java 11.
 
