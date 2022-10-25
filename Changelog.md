@@ -5,6 +5,9 @@
 These releases are limited to a small group of selected users.
 
 _Current alpha_
+* Work in progress.
+
+_Beta 4.716b (10/25/2022):_
 * Added Wi-Fi 5/6/7 labels and improved Wi-Fi connection identification on Android 11+ devices.
 * Improved web upload error handling; log files now exported for inspection if server reports internal error.
 * Resolved issue with 5G-NR band sticking when NR connection is maintained but band changes.
