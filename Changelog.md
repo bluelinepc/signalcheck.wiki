@@ -13,7 +13,7 @@ _Beta 4.716b (10/25/2022):_
 * Resolved issue with 5G-NR band sticking when NR connection is maintained but band changes.
 * Resolved issue with Radio Info system shortcut not working on Android 11+.
 * Resolved issue with T-Mobile n25 being improperly identified on some devices.
-* Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.
+~~* Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.~~
 * Updated numerous libraries.
 
 _Beta 4.715b (10/10/2022):_
