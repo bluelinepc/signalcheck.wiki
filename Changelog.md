@@ -7,6 +7,9 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress.
 
+_Beta 4.722b (12/7/2022):_
+* Resolved null pointer exceptions on web login.
+
 _Beta 4.721b (12/7/2022):_
 * Added accent colors for additional wireless providers.
 * Added full account authentication for web uploads.
