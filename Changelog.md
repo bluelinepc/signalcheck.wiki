@@ -7,6 +7,16 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress.
 
+_Beta 4.721b (12/7/2022):_
+* Added accent colors for additional wireless providers.
+* Added full account authentication for web uploads.
+* Improved web upload processing and error handling.
+* Resolved issue with delayed status bar icon at startup on Android 12+ devices.
+* Updated numerous libraries.
+
+_Beta 4.718b-4.720b (10/27/2022):_
+* Debugging web upload error handling and reporting.
+
 _Beta 4.717b (10/25/2022):_
 * Improved web upload error handling and reporting.
 * Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.
