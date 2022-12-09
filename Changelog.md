@@ -8,7 +8,7 @@ _Current alpha_
 * Work in progress.
 
 _Beta 4.723b-4.724b (12/8/2022):_
-* Added additional logging to resolve null pointer exceptions on web login.
+* Resolved null pointer exceptions on web login.
 
 _Beta 4.722b (12/7/2022):_
 * ~~Resolved null pointer exceptions on web login.~~
