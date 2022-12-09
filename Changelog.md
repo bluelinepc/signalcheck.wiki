@@ -7,7 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress.
 
-_Beta 4.723b-4.724b (12/8/2022):_
+_Beta 4.723b-4.725b (12/8/2022):_
 * Resolved null pointer exceptions on web login.
 
 _Beta 4.722b (12/7/2022):_
