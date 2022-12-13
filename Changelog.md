@@ -10,75 +10,6 @@ _Current alpha_
 _Beta 4.73b (12/13/2022):_
 * Adjusted neighbor cell display to only indicate component carrier if primary (PCC).
 * Align with public release.
-
-_Beta 4.726b (12/9/2022):_
-* Resolved force closes when internal storage access unavailable on app launch.
-* Resolved null pointer exceptions on web login.
-
-_Beta 4.722-4.725b (12/8/2022):_
-* Debugging null pointer exceptions on web login.
-
-_Beta 4.721b (12/7/2022):_
-* Added accent colors for additional wireless providers.
-* Added full account authentication for web uploads.
-* Improved web upload processing and error handling.
-* Resolved issue with delayed status bar icon at startup on Android 12+ devices.
-* Updated numerous libraries.
-
-_Beta 4.718b-4.720b (10/27/2022):_
-* Debugging web upload error handling and reporting.
-
-_Beta 4.717b (10/25/2022):_
-* Improved web upload error handling and reporting.
-* Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.
-
-_Beta 4.716b (10/25/2022):_
-* Added Wi-Fi 5/6/7 labels and improved Wi-Fi connection identification on Android 11+ devices.
-* Improved web upload error handling; log files now exported for inspection if server reports internal error.
-* Resolved issue with 5G-NR band sticking when NR connection is maintained but band changes.
-* Resolved issue with Radio Info system shortcut not working on Android 11+.
-* Resolved issue with T-Mobile n25 being improperly identified on some devices.
-* ~~Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.~~
-* Updated numerous libraries.
-
-_Beta 4.715b (10/10/2022):_
-* Added Wi-Fi 6E support.
-* ~~Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.~~
-* Updated numerous libraries.
-* Updated source/target compatibility to Java 11.
-
-_Beta 4.714b (8/29/2022):_
-* Resolved issue with NR neighbor cells being improperly displayed as LTE band 252.
-* ~~Resolved issue with T-Mobile MVNO n41 being improperly identified on some Samsung devices.~~
-* Updated numerous libraries.
-* Updated target API to Android 13.
-
-_Beta 4.713b (7/27/2022):_
-* Added carrier aggregation info to trail logs and web uploads.
-* Added accent color for Dish Wireless.
-* Improved accuracy of LTE TA correction option.
-* Improved app stability and reduced ANRs.
-* Optimized method to display pending web entries on main screen.
-* Removed RSRP filter for web uploads.
-* ~~Resolved issue with T-Mobile n41 being improperly identified on some Samsung devices.~~
-* Updated numerous libraries.
-* Updated provider database.
-
-_Beta 4.712b (5/23/2022):_
-* Improved app stability and reduced ANRs.
-* Optimized location service auto-restart function.
-* Reduced app size with leaner Google Play library.
-* Removed Sprint 1×800 features.
-* Resolved force closes on Android 12+ devices when no cells were connected.
-
-_Beta 4.711b (5/22/2022):_
-* Added swipe-to-refresh feature on main screen.
-* Adjusted location service to automatically restart if the device location is 10 minutes old.
-* Adjusted web uploads to include NR data without a valid TAC.
-* Implemented new cell identification methods for Android 12+ devices.
-* Numerous minor display improvements.
-* Updated numerous libraries.
-* Updated target API to Android 12L.
 </details>
 
 ### Version 4.73 (Released 12/13/2022)
@@ -97,7 +28,7 @@ _Beta 4.711b (5/22/2022):_
 <li>Reduced app size with leaner Google Play library.
 <li>Removed Sprint 1x800 features.
 <li>Resolved force closes on Android 12+ devices when no cells were connected.
-<li>Resolved force closes when internal storage access unavailable on app launch.
+<li>Resolved force closes when internal storage access is unavailable on app launch.
 <li>Resolved issue with 5G-NR band sticking when NR connection is maintained but band changes.
 <li>Resolved issue with delayed status bar icon at startup on Android 12+ devices.
 <li>Resolved issue with NR neighbor cells being improperly displayed as LTE band 252.
