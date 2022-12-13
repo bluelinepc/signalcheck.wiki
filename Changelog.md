@@ -7,7 +7,12 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress.
 
+_Beta 4.73b (12/13/2022):_
+* Adjusted neighbor cell display to only indicate component carrier if primary (PCC).
+* Align with public release.
+
 _Beta 4.726b (12/9/2022):_
+* Resolved force closes when internal storage access unavailable on app launch.
 * Resolved null pointer exceptions on web login.
 
 _Beta 4.722-4.725b (12/8/2022):_
@@ -75,6 +80,35 @@ _Beta 4.711b (5/22/2022):_
 * Updated numerous libraries.
 * Updated target API to Android 12L.
 </details>
+
+### Version 4.73 (Released 12/13/2022)
+<ul>
+<li>Added accent colors for additional wireless providers.
+<li>Added carrier aggregation info to trail logs and web uploads.
+<li>Added swipe-to-refresh feature on main screen.
+<li>Added Wi-Fi 5/6/7 labels and improved Wi-Fi connection identification on Android 11+ devices.
+<li>Added Wi-Fi 6E support.
+<li>Adjusted location service to automatically restart if the device location is 10 minutes old.
+<li>Adjusted neighbor cell display to only indicate component carrier if primary (PCC).
+<li>Implemented new cell identification methods for Android 12+ devices.
+<li>Improved accuracy of LTE TA correction option.
+<li>Improved app stability and reduced ANRs.
+<li>Numerous minor display improvements.
+<li>Optimized location service auto-restart function.
+<li>Reduced app size with leaner Google Play library.
+<li>Removed Sprint 1x800 features.
+<li>Resolved force closes on Android 12+ devices when no cells were connected.
+<li>Resolved force closes when internal storage access unavailable on app launch.
+<li>Resolved issue with 5G-NR band sticking when NR connection is maintained but band changes.
+<li>Resolved issue with delayed status bar icon at startup on Android 12+ devices.
+<li>Resolved issue with NR neighbor cells being improperly displayed as LTE band 252.
+<li>Resolved issue with Radio Info system shortcut not working on Android 11+.
+<li>Resolved issue with n25 and n41 being improperly identified on some devices.
+<li>Updated numerous libraries.
+<li>Updated provider database.
+<li>Updated source/target compatibility to Java 11.
+<li>Updated target API to Android 13.
+</ul>
 
 ### Version 4.71 (Released 2/16/2022)
 <ul>
