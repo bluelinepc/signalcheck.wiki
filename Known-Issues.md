@@ -1,9 +1,11 @@
-Some issues impact the functionality and reliability of SignalCheck, and need to be resolved by other entities.
+These are elements within SignalCheck which are known to not work as well as they should, but the cause is out of our hands at the moment; Google or a device manufacturer will need to fix the issue. Some issues impact all Android devices, some impact only certain Android versions, and some impact only certain devices.
 
-### Android OS bugs
-Please help raise awareness of these bugs to Google and the developers that maintain the Android operating system by adding a "**+1**" to each of the following issues. This only requires a click of the <img src="https://user-images.githubusercontent.com/7396888/207666885-e4421708-4293-48f7-880b-5cb16a4e0917.png" width="36" alt="+1"> icon on the top right of each issue page. This will increase the visibility of the bug report, which increases the likelihood of a faster resolution.
+### Android OS issues
+Please help raise awareness of these bugs to Google and the developers that maintain the Android operating system by adding a "**+1**" to each of the following entries on the official Android Issue Tracker. This only requires a click of the <img src="https://user-images.githubusercontent.com/7396888/207666885-e4421708-4293-48f7-880b-5cb16a4e0917.png" width="36" alt="+1"> icon on the top right of each issue page. This will increase the visibility of the bug report, which increases the likelihood of a faster resolution.
 
-[Issue 244063666](https://issuetracker.google.com/issues/244063666) breaks several of the SignalCheck status bar icons on Android 13+.
+[Issue 244063666](https://issuetracker.google.com/issues/244063666) breaks several of the SignalCheck status bar icons on Android 13+, including the popular "Network Type and Signal Strength" icon.
+
+[Issue 253539094](https://issuetracker.google.com/issues/253539094) causes improper 5G-NR bands to be reported to SignalCheck.
 
 [Issue 215232946](https://issuetracker.google.com/issues/215232946) limits 5G-NR information available to SignalCheck.
 
@@ -12,3 +14,9 @@ Please help raise awareness of these bugs to Google and the developers that main
 [Issue 188565322](https://issuetracker.google.com/issues/188565322) limits carrier aggregation information available to SignalCheck.
 
 [Issue 175741235](https://issuetracker.google.com/issues/175741235) limits mobile cell information available to SignalCheck.
+
+### Manufacturer-specific issues
+
+Users on some **OnePlus** devices and other users with **third-party launchers** including some versions of **Nova Launcher** report that the SignalCheck notification icon(s) remain white even when a light background color is present on the status bar on some OS versions. This is controlled by the launcher and will need to be fixed by OnePlus or the launcher developer(s). The SignalCheck icons are designed in accordance with Android developer guidelines.
+
+Most, if not all, **Huawei** devices do not report signal information to the Android OS, therefore SignalCheck (and other similar apps) cannot obtain any useful data. Please feel free to submit diagnostic reports from within the app (_Help_ > _Send Diagnostics_); perhaps some valid data may appear in future device updates.
