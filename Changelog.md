@@ -7,12 +7,15 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress.
 
+_Beta 4.731b (12/14/2022):_
+* Align with public release 4.73.
+* Resolved issue with n25 and n41 being improperly identified on additional devices.
+
 _Beta 4.73b (12/13/2022):_
 * Adjusted neighbor cell display to only indicate component carrier if primary (PCC).
-* Align with public release.
 </details>
 
-### Version 4.73 (Released 12/13/2022)
+### Version 4.73 (Released 12/14/2022)
 <ul>
 <li>Added accent colors for additional wireless providers.
 <li>Added carrier aggregation info to trail logs and web uploads.
