@@ -7,6 +7,11 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress.
 
+_Beta 4.732b (12/17/2022):_
+* Added accent colors for additional wireless providers.
+* Resolved force closes on app update when users had imported a log database from a newer version of the app.
+* Updated provider database.
+
 _Beta 4.731b (12/14/2022):_
 * Align with public release 4.73.
 * Resolved issue with n25 and n41 being improperly identified on additional devices.
