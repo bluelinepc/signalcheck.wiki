@@ -7,6 +7,11 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress.
 
+* Improved display of web data connection errors.
+* Resolved force closes when location permission not granted on some devices.
+* Resolved force closes when no signal information was available on some devices.
+* Resolved issue with n41 being improperly identified on additional devices.
+
 _Beta 4.732b (12/17/2022):_
 * Added accent colors for additional wireless providers.
 * Resolved force closes on app update when users had imported a log database from a newer version of the app.
@@ -32,7 +37,6 @@ _Beta 4.73b (12/13/2022):_
 <li>Improved accuracy of LTE TA correction option.
 <li>Improved app stability and reduced ANRs.
 <li>Numerous minor display improvements.
-<li>Optimized location service auto-restart function.
 <li>Reduced app size with leaner Google Play library.
 <li>Removed Sprint 1x800 features.
 <li>Resolved force closes on Android 12+ devices when no cells were connected.
