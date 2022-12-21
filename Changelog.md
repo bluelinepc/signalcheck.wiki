@@ -7,6 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress.
 
+_Beta 4.733b (12/20/2022):_
 * Improved display of web data connection errors.
 * Resolved force closes when location permission not granted on some devices.
 * Resolved force closes when no signal information was available on some devices.
