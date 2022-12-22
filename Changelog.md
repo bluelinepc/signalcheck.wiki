@@ -7,9 +7,9 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress.
 
-_Beta 4.741b (12/22/2022):_
-* Align with public release 4.74.
+_Beta 4.74b (12/22/2022):_
 * Added new customizable shortcut button to action bar.
+* Align with public release.
 
 _Beta 4.733b (12/20/2022):_
 * Improved display of web data connection errors.
