@@ -32,6 +32,7 @@ _Beta 4.73b (12/13/2022):_
 
 ### Version 4.74 (Released 12/22/2022)
 * Added accent colors for additional wireless providers.
+* Added new customizable shortcut button to action bar.
 * Resolved force closes on app update when users had imported a log database from a newer version of the app.
 * Resolved force closes when location permission not granted on some devices.
 * Resolved force closes when no signal information was available on some devices.
