@@ -7,6 +7,10 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress.
 
+_Beta 4.741b (12/22/2022):_
+* Align with public release 4.74.
+* Added new customizable shortcut button to action bar.
+
 _Beta 4.733b (12/20/2022):_
 * Improved display of web data connection errors.
 * Resolved force closes when location permission not granted on some devices.
@@ -25,6 +29,14 @@ _Beta 4.731b (12/14/2022):_
 _Beta 4.73b (12/13/2022):_
 * Adjusted neighbor cell display to only indicate component carrier if primary (PCC).
 </details>
+
+### Version 4.74 (Released 12/22/2022)
+* Added accent colors for additional wireless providers.
+* Resolved force closes on app update when users had imported a log database from a newer version of the app.
+* Resolved force closes when location permission not granted on some devices.
+* Resolved force closes when no signal information was available on some devices.
+* Resolved issue with n25 and n41 being improperly identified on additional devices.
+* Updated provider database.
 
 ### Version 4.73 (Released 12/14/2022)
 <ul>
