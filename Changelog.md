@@ -10,7 +10,7 @@ _Current alpha_
 _Beta 4.741b (12/27/2022):_
 * Improved identification of DISH Wireless LTE connections.
 * Improved updating of pending web count on main screen.
-* Resolved issue with n2 and n25 being improperly identified as n41 on some devices.
+* Resolved issue with n2 and n25 being improperly identified on some devices.
 
 _Beta 4.74b (12/22/2022):_
 * Added new customizable shortcut button to action bar.
