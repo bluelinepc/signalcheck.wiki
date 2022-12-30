@@ -6,6 +6,7 @@ These releases are limited to a small group of selected users.
 
 _Current alpha_
 * Work in progress..
+* Added accent colors for all wireless providers.
 * Added dual SIM support on Android 10+ devices.
 * Added menu options to delete cached and rejected web upload clusters.
 * Resolved issue with n2 and n25 being improperly identified on additional devices.
