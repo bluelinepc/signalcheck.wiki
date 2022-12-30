@@ -6,7 +6,7 @@ These releases are limited to a small group of selected users.
 
 _Current alpha_
 * Work in progress..
-* Added dual-SIM support on Android 10+.
+* Added dual-SIM support on Android 10+ devices.
 * Resolved issue with n2 and n25 being improperly identified on additional devices.
 * Resolved issue with web upload notification displaying an error when 0 points were validated.
 
