@@ -9,6 +9,7 @@ _Current alpha_
 * Added accent colors for all wireless providers.
 * Added dual SIM support on Android 10+ devices.
 * Added menu options to delete cached and rejected web upload clusters.
+* Improved detection of Wi-Fi connections when there is no mobile connection.
 * Resolved issue with n2 and n25 being improperly identified on additional devices.
 * Resolved issue with web upload notification displaying an error when 0 points were validated.
 
