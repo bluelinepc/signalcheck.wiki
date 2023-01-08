@@ -10,6 +10,7 @@ _Current alpha_
 * Added dual SIM support on Android 10+ devices.
 * Added menu options to delete cached and rejected web upload clusters.
 * Improved detection of Wi-Fi connections when there is no mobile connection.
+* Overhauled Location Service routines and reduced default minimum location update interval to 3 seconds.
 * Resolved issue with n2 and n25 being improperly identified on additional devices.
 * Resolved issue with web upload notification displaying an error when 0 points were validated.
 
