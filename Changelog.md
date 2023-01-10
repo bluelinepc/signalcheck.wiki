@@ -6,10 +6,13 @@ These releases are limited to a small group of selected users.
 
 _Current alpha_
 * Work in progress..
+
+_Beta 4.742b (1/10/2023):_
 * Added accent colors for all wireless providers.
-* Added dual SIM support on Android 10+ devices.
+* Added option to enable dual SIM support on Android 10+ devices (see Beta Crew Settings).
 * Added menu options to delete cached and rejected web upload clusters.
 * Improved detection of Wi-Fi connections when there is no mobile connection.
+* Improved Mobile Networks shortcut on Android 10+ devices.
 * Overhauled Location Service routines and reduced default minimum location update interval to 3 seconds.
 * Resolved issue with n2 and n25 being improperly identified on additional devices.
 * Resolved issue with web upload notification displaying an error when 0 points were validated.
