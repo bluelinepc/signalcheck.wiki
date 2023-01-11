@@ -7,9 +7,13 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
+_Beta 4.743b (1/11/2023):_
+* Added multi-tone accent colors for some wireless providers.
+* Resolved issue with some web data points failing upload validation when recorded in dual SIM mode.
+
 _Beta 4.742b (1/10/2023):_
 * Added accent colors for all wireless providers.
-* Added option to enable dual SIM support on Android 10+ devices (see Beta Crew Settings).
+* Added option to enable NR/LTE dual SIM support on Android 10+ devices (see Beta Crew Settings).
 * Added menu options to delete cached and rejected web upload clusters.
 * Improved detection of Wi-Fi connections when there is no mobile connection.
 * Improved Mobile Networks shortcut on Android 10+ devices.
