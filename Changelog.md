@@ -7,9 +7,14 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
+_Beta 4.743b (1/12/2023):_
+* Added option to automatically trigger mobile connection reset when connection is lost (requires root).
+* Adjusted cell ID formatting for DISH Wireless 5G-NR connections.
+* Resolved issue with some web data points failing upload validation when recorded in dual SIM mode.
+
 _Beta 4.743b (1/11/2023):_
 * Added multi-tone accent colors for some wireless providers.
-* Resolved issue with some web data points failing upload validation when recorded in dual SIM mode.
+* ~~Resolved issue with some web data points failing upload validation when recorded in dual SIM mode.~~
 
 _Beta 4.742b (1/10/2023):_
 * Added accent colors for all wireless providers.
