@@ -7,9 +7,16 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
-_Beta 4.743b (1/12/2023):_
-* Added option to automatically trigger mobile connection reset when connection is lost (requires root).
+_Beta 4.745b (1/13/2023):_
 * Adjusted cell ID formatting for DISH Wireless 5G-NR connections.
+* Improved identification of DISH Wireless 5G-NR connections.
+* Resolved issue with 5G-NR Alerts always displaying site ID in hex format.
+* Updated LTE frequency classes for B10 (AWS), B66 (AWS-3), and B70 (AWS-4).
+* Updated Verizon 5G-NR sector calculations.
+
+_Beta 4.744b (1/12/2023):_
+* Added option to automatically trigger mobile connection reset when connection is lost (requires root).
+* ~~Adjusted cell ID formatting for DISH Wireless 5G-NR connections.~~
 * Resolved issue with some web data points failing upload validation when recorded in dual SIM mode.
 
 _Beta 4.743b (1/11/2023):_
