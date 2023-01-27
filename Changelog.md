@@ -7,6 +7,16 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
+_Beta 4.746b (1/26/2023):_
+* Added option to show timestamps for each mobile connection.
+* Implemented support for predictive back gesture.
+* Resolved force closes at launch when subscription manager was not initialized.
+* Resolved force closes on some devices when LTE GCI was invalid.
+* Resolved force closes when provider accent color is unknown.
+* Resolved issue with some database resources not being properly closed.
+* Resolved issue with some LTE AWS connections incorrectly displaying as AWS-3.
+* Updated internal libraries.
+
 _Beta 4.745b (1/13/2023):_
 * Adjusted cell ID formatting for DISH Wireless 5G-NR connections.
 * Improved identification of DISH Wireless 5G-NR connections.
