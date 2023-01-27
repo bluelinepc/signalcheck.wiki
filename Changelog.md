@@ -7,6 +7,9 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
+_Beta 4.747b (1/26/2023):_
+* Resolved force closes at launch on some devices.
+
 _Beta 4.746b (1/26/2023):_
 * Added option to show timestamps for each mobile connection.
 * Implemented support for predictive back gesture.
