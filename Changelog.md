@@ -6,6 +6,22 @@ These releases are limited to a small group of selected users.
 
 _Current alpha_
 * Work in progress..
+* Added option to colorize text on Location display to indicate low accuracy (yellow when Trail Logger is enabled) or outdated timestamp (red).
+* Added option to configure maximum age of location data before the Location Service is automatically restarted.
+* Added option to set maximum number of individual neighbor cells to display.
+* Added timestamp to Wi-Fi connection when option is enabled.
+* Adjusted Location Service parameters to minimize location update delays.
+* Changed Location display option to allow coordinates to be hidden but still display accuracy and/or timestamp.
+* Resolved force closes on some devices that required additional Android permissions.
+* Resolved force closes related to concurrent exceptions.
+* Resolved issue with blank LTE/NR timestamps in certain circumstances.
+* Resolved issue with inconsistent diagnostics in dual SIM mode.
+* Resolved issue with Location Service restarts at launch.
+* Resolved issue with LTE TA display formatting in certain circumstances.
+* Resolved issue with non-LTE site notes unable to be added/edited.
+* Resolved issue with web data entries labeled with the wrong provider name being validated for upload on some dual SIM devices.
+* Updated internal libraries.
+* Updated T-Mobile/Sprint accent color.
 
 _Beta 4.747b (1/26/2023):_
 * Resolved force closes at launch on some devices.
