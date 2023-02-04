@@ -6,6 +6,8 @@ These releases are limited to a small group of selected users.
 
 _Current alpha_
 * Work in progress..
+
+_Beta 4.749b (2/4/2023):_
 * Added option to colorize text on Location display to indicate low accuracy (yellow when Trail Logger is enabled) or outdated timestamp (red).
 * Added option to configure maximum age of location data before the Location Service is automatically restarted.
 * Added option to set maximum number of individual neighbor cells to display.
