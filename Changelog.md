@@ -19,6 +19,7 @@ _Current alpha_
 * Resolved issue with inconsistent diagnostics in dual SIM mode.
 * Resolved issue with Location Service restarts at launch.
 * Resolved issue with LTE TA display formatting in certain circumstances.
+* Resolved issue with n41 being improperly identified on some devices.
 * Resolved issue with non-LTE site notes unable to be added/edited.
 * Resolved issue with web data entries labeled with the wrong provider name being validated for upload on some dual SIM devices.
 * Updated internal libraries.
