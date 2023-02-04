@@ -14,6 +14,7 @@ _Current alpha_
 * Changed Location display option to allow coordinates to be hidden but still display accuracy and/or timestamp.
 * Resolved force closes on some devices that required additional Android permissions.
 * Resolved force closes related to concurrent exceptions.
+* Resolved force closes related to excessive listeners registered.
 * Resolved issue with blank LTE/NR timestamps in certain circumstances.
 * Resolved issue with inconsistent diagnostics in dual SIM mode.
 * Resolved issue with Location Service restarts at launch.
