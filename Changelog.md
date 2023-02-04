@@ -19,6 +19,7 @@ _Beta 4.749b (2/4/2023):_
 * Resolved force closes related to excessive listeners registered.
 * Resolved issue with blank LTE/NR timestamps in certain circumstances.
 * Resolved issue with inconsistent diagnostics in dual SIM mode.
+* Resolved issue with invalid entries cross-logged in dual SIM mode.
 * Resolved issue with Location Service restarts at launch.
 * Resolved issue with LTE TA display formatting in certain circumstances.
 * Resolved issue with n41 being improperly identified on some devices.
