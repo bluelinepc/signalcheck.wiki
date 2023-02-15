@@ -7,7 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
-_Beta 4.751b (2/14/2023):_
+_Beta 4.751b (2/15/2023):_
 * Implemented new web data upload handler.
 * Resolved force closes at launch on some devices.
 * Resolved force closes related to synchronization issues.
