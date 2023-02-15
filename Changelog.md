@@ -10,7 +10,7 @@ _Current alpha_
 _Beta 4.751b (2/14/2023):_
 * Resolved force closes at launch on some devices.
 * Resolved force closes related to synchronization issues.
-* Resolved force closes when attempting to restart Location Service in background.
+* Resolved force closes when Location Service attempts to auto-restart in background.
 * Updated internal libraries.
 
 _Beta 4.749b (2/4/2023):_
