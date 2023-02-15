@@ -7,6 +7,12 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
+_Beta 4.751b (2/14/2023):_
+* Resolved force closes at launch on some devices.
+* Resolved force closes related to synchronization issues.
+* Resolved force closes when attempting to restart Location Service in background.
+* Updated internal libraries.
+
 _Beta 4.749b (2/4/2023):_
 * Added option to colorize text on Location display to indicate low accuracy (yellow when Trail Logger is enabled) or outdated timestamp (red).
 * Added option to configure maximum age of location data before the Location Service is automatically restarted.
