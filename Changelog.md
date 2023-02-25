@@ -10,7 +10,7 @@ _Current alpha_
 _Beta 4.752b (2/20/2023):_
 * Improved internal error reporting.
 * Resolved force closes at launch on some Samsung Galaxy S23 devices.
-* Resolved issue with invalid Wi-Fi information displaying when there is no Wi-Fi connection.
+* ~~Resolved issue with invalid Wi-Fi information displaying when there is no Wi-Fi connection.~~
 * Resolved issue with stale 5G-NR data displaying after connection is lost.
 * Resolved issue with web upload notification initially displaying a stale error message.
 
