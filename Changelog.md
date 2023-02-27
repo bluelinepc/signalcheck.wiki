@@ -7,6 +7,14 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
+_Beta 4.753b (2/27/2023):_
+* Code optimizations and enhancements.
+* Resolved force closes related to Wi-Fi routine synchronization issues.
+* Resolved force closes when attempting to upload web data on some Samsung Galaxy S23 devices.
+* Resolved issue with invalid Wi-Fi information displaying when there is no Wi-Fi connection.
+* Resolved issue with stale 5G-NR label displaying on NSA connections.
+* Updated internal security library.
+
 _Beta 4.752b (2/20/2023):_
 * Improved internal error reporting.
 * Resolved force closes at launch on some Samsung Galaxy S23 devices.
