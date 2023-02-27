@@ -8,7 +8,7 @@ _Current alpha_
 * Work in progress..
 
 _Beta 4.754b (2/27/2023):_
-Resolved force closes when attempting to log into web server on some Samsung Galaxy S23 devices.
+* Resolved force closes when attempting to log into web server on some Samsung Galaxy S23 devices.
 
 _Beta 4.753b (2/27/2023):_
 * Code optimizations and enhancements.
