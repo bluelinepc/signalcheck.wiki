@@ -7,6 +7,9 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
+_Beta 4.755b (3/2/2023):_
+* Updated app backup settings to exclude login data from attempting to be restored.
+
 _Beta 4.754b (2/27/2023):_
 * Resolved force closes when attempting to log into web server on some Samsung Galaxy S23 devices.
 
