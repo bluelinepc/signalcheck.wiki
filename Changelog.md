@@ -7,7 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
-_Beta 4.755b (3/3/2023):_
+_Beta 4.756b (3/3/2023):_
 * Resolved force closes when attempting to connect to web data server on some devices.
 
 _Beta 4.755b (3/2/2023):_
