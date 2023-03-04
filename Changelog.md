@@ -7,16 +7,19 @@ These releases are limited to a small group of selected users.
 _Current alpha_
 * Work in progress..
 
+_Beta 4.755b (3/3/2023):_
+* Resolved force closes when attempting to connect to web data server on some devices.
+
 _Beta 4.755b (3/2/2023):_
 * Updated app backup settings to exclude login data from attempting to be restored.
 
 _Beta 4.754b (2/27/2023):_
-* Resolved force closes when attempting to log into web server on some Samsung Galaxy S23 devices.
+* ~~Resolved force closes when attempting to log into web server on some Samsung Galaxy S23 devices.~~
 
 _Beta 4.753b (2/27/2023):_
 * Code optimizations and enhancements.
 * Resolved force closes related to Wi-Fi routine synchronization issues.
-* Resolved force closes when attempting to upload web data on some Samsung Galaxy S23 devices.
+* ~~Resolved force closes when attempting to upload web data on some Samsung Galaxy S23 devices.~~
 * Resolved issue with invalid Wi-Fi information displaying when there is no Wi-Fi connection.
 * Resolved issue with stale 5G-NR label displaying on NSA connections.
 * Updated internal security library.
