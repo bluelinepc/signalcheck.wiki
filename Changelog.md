@@ -4,7 +4,7 @@
 
 These releases are limited to a small group of selected users.
 
-_Current alpha_
+_Current alpha:_
 * Work in progress..
 
 _Beta 4.756b (3/3/2023):_
