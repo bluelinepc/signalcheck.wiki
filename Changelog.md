@@ -14,6 +14,7 @@ _Beta 4.757b (3/10/2023):_
 * Resolved issue with n41 displaying as n38 on dual-SIM devices connected to AT&T or Verizon.
 * Resolved issue with stale 5G-NR data displaying after connection is lost.
 * Resolved issue with unknown 5G-NR NCI displayed as "0" on some devices.
+* Updated internal libraries.
 * Updated provider database.
 
 _Beta 4.756b (3/3/2023):_
