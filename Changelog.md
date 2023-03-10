@@ -7,6 +7,15 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress..
 
+_Beta 4.757b (3/10/2023):_
+Added accent color and display name for Orange.
+Changed Services menu icon behavior, it is now locked/unlocked with the indicator icons.
+Resolved issue with invalid LTE B33 cells being displayed.
+Resolved issue with n41 displaying as n38 on dual-SIM devices connected to AT&T or Verizon.
+Resolved issue with stale 5G-NR data displaying after connection is lost.
+Resolved issue with unknown 5G-NR NCI displayed as "0" on some devices.
+Updated provider database.
+
 _Beta 4.756b (3/3/2023):_
 * Resolved force closes when attempting to connect to web data server on some devices.
 
