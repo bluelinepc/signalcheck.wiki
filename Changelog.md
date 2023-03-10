@@ -9,7 +9,7 @@ _Current alpha:_
 
 _Beta 4.757b (3/10/2023):_
 * Added accent color and display name for Orange.
-* Changed Services menu icon behavior, it is now locked/unlocked with the indicator icons.
+* Changed Services menu icon behavior; it is now locked/unlocked with the indicator icons.
 * Resolved issue with invalid LTE B33 cells being displayed.
 * Resolved issue with n41 displaying as n38 on dual-SIM devices connected to AT&T or Verizon.
 * Resolved issue with stale 5G-NR data displaying after connection is lost.
