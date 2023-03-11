@@ -10,7 +10,7 @@ _Current alpha:_
 _Beta 4.758b (3/10/2023):_
 * Added support for new LTE bands.
 * Improved identification of NR neighbor cells being reported as LTE neighbor cells.
-* Improved identification of NSA NR band/channel on some devices.
+* Improved identification of NSA NR band/channel and PCI on some devices.
 * Resolved issue with context errors when exporting logs.
 
 _Beta 4.757b (3/10/2023):_
