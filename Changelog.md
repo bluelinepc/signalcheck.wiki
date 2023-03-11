@@ -7,7 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress..
 
-_Beta 4.758b (TBA):_
+_Beta 4.758b (3/10/2023):_
 * Added support for new LTE bands.
 * Improved accuracy of 5G-NR neighbor cell band display.
 * Improved identification of 5G-NR neighbor cells being reported as LTE neighbor cells.
