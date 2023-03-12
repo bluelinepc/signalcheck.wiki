@@ -8,11 +8,10 @@ _Current alpha:_
 * Work in progress..
 
 _Beta 4.758b (3/10/2023):_
+* Added identification of NSA 5G-NR band/channel and PCI on some devices.
 * Added support for new LTE bands.
 * Improved accuracy of 5G-NR neighbor cell band display.
 * Improved identification of 5G-NR neighbor cells being reported as LTE neighbor cells.
-* Improved identification of NSA 5G-NR band/channel and PCI on some devices.
-* Resolved issue with context errors when exporting logs.
 
 _Beta 4.757b (3/10/2023):_
 * Added accent color and display name for Orange.
