@@ -7,6 +7,14 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress..
 
+_Beta 4.759b (3/16/2023):_
+* Added LTE band alerts for new bands added in 4.758b.
+* Improved display of LTE neighbor cells with non-LTE EARFCNs.
+* Resolved issue with connected NSA 5G-NR cell simultaneously displaying as a neighbor cell.
+* Resolved issue with invalid 5G-NR CSI-SINR value displaying.
+* Resolved issue with invalid 5G-NR TAC value displaying.
+* Resolved issue with stale 5G-NR data displaying after connection is lost.
+
 _Beta 4.758b (3/10/2023):_
 * Added identification of NSA 5G-NR band/channel and PCI on some devices.
 * Added support for new LTE bands.
