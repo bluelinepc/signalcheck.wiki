@@ -10,7 +10,7 @@ _Current alpha:_
 _Beta 4.76b (3/29/2023):_
 * Added display of NSA 5G-NR band to main screen.
 * Code optimizations and enhancements.
-* Resolved issue with inaccurate connection type display in dual-SIM mode.
+* Resolved issue with occasional inaccurate connection type display in dual-SIM mode.
 
 _Beta 4.759b (3/16/2023):_
 * Added LTE band alerts for new bands added in 4.758b.
