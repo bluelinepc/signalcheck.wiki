@@ -7,8 +7,11 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress..
 
+_Beta 4.761b (3/30/2023):_
+* Resolved issue with missing NSA 5G-NR band display when frequency is identified on some devices.
+
 _Beta 4.76b (3/29/2023):_
-* Added display of NSA 5G-NR band to main screen.
+* Added display of NSA 5G-NR band to main screen when frequency is identified.
 * Code optimizations and enhancements.
 * Resolved issue with occasional inaccurate connection type display in dual-SIM mode.
 
