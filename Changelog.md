@@ -7,6 +7,9 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress..
 
+_Beta 4.77b (4/3/2023):_
+* Align with public release.
+
 _Beta 4.761b (3/30/2023):_
 * Resolved issue with missing NSA 5G-NR band display when frequency is identified on some devices.
 
@@ -156,6 +159,52 @@ _Beta 4.731b (12/14/2022):_
 _Beta 4.73b (12/13/2022):_
 * Adjusted neighbor cell display to only indicate component carrier if primary (PCC).
 </details>
+
+### Version 4.77 (Released 4/3/2023)
+* Added identification of NSA 5G-NR band/channel and PCI on some devices.
+* Added option to automatically trigger mobile connection reset when connection is lost (requires root).
+* Added option to colorize text on Location display to indicate low accuracy (yellow when Trail Logger is enabled) or outdated timestamp (red).
+* Added option to configure maximum age of location data before the Location Service is automatically restarted.
+* Added option to set maximum number of individual neighbor cells to display.
+* Added option to show individual timestamps for each connection type.
+* Added support for new LTE bands.
+* Adjusted Location Service parameters to minimize location update delays.
+* Changed Location display option to allow coordinates to be hidden but still display accuracy and/or timestamp.
+* Changed Services menu icon behavior; it is now locked/unlocked with the indicator icons.
+* Code optimizations and enhancements.
+* Implemented support for predictive back gesture.
+* Improved accent colors for all wireless providers.
+* Improved accuracy of 5G-NR neighbor cell band display.
+* Improved detection of Wi-Fi connections when there is no mobile connection.
+* Improved display of LTE neighbor cells with non-LTE EARFCNs.
+* Improved identification of 5G-NR neighbor cells being reported as LTE neighbor cells.
+* Improved identification of DISH Wireless connections.
+* Improved internal error reporting.
+* Improved Mobile Networks shortcut on Android 10+ devices.
+* Overhauled Location Service routines and reduced default minimum location update interval to 3 seconds.
+* Resolved force closes at launch on some devices.
+* Resolved force closes on some devices that required additional Android permissions.
+* Resolved force closes on some devices when LTE GCI was invalid.
+* Resolved force closes when Location Service attempts to auto-restart in background.
+* Resolved issue with 5G-NR Alerts always displaying site ID in hex format.
+* Resolved issue with connected NSA 5G-NR cell simultaneously displaying as a neighbor cell.
+* Resolved issue with invalid 5G-NR CSI-SINR value displaying.
+* Resolved issue with invalid 5G-NR TAC value displaying.
+* Resolved issue with invalid LTE B33 cells being displayed.
+* Resolved issue with invalid Wi-Fi information displaying when there is no Wi-Fi connection.
+* Resolved issue with Location Service restarts at launch.
+* Resolved issue with LTE TA display formatting in certain circumstances.
+* Resolved issue with n2 and n25 being improperly identified on some devices.
+* Resolved issue with n41 being improperly identified on some devices.
+* Resolved issue with some database resources not being properly closed.
+* Resolved issue with some LTE AWS connections incorrectly displaying as AWS-3.
+* Resolved issue with stale 5G-NR data displaying after connection is lost.
+* Resolved issue with stale 5G-NR label displaying on NSA connections.
+* Resolved issue with unknown 5G-NR NCI displayed as "0" on some devices.
+* Updated internal libraries.
+* Updated LTE frequency classes for B10 (AWS), B66 (AWS-3), and B70 (AWS-4).
+* Updated provider database.
+* Updated Verizon 5G-NR sector calculations.
 
 ### Version 4.74 (Released 12/22/2022)
 * Added accent colors for additional wireless providers.
