@@ -7,6 +7,15 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress..
 
+_Beta 4.771b (4/12/2023):_
+* Code optimizations and enhancements.
+* Resolved force closes when phone permission was not granted on some older devices.
+* Resolved issue with incorrect 5G-NR band reporting when connected to Hi3G n78.
+* Resolved issue with internal crash reporting library initialization errors on some devices.
+* Resolved issue with missing icons on some devices.
+* Resolved issue with Wi-Fi info only updating on connection/disconnection.
+* Updated internal libraries.
+
 _Beta 4.77b (4/3/2023):_
 * Align with public release.
 
