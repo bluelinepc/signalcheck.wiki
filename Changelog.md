@@ -7,14 +7,23 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress..
 
-_Beta 4.781b (4/28/2023):_
-* Work in progress..
+_Beta 4.78b (4/28/2023):_
+* Resolved issue with incorrect 5G-NR bands displayed on many devices due to Android bug.
+
+_Beta 4.771b (4/12/2023):_
+* Code optimizations and enhancements.
+* Resolved force closes when phone permission was not granted on some older devices.
+* Resolved issue with incorrect 5G-NR band reporting when connected to Hi3G n78.
+* Resolved issue with internal crash reporting library initialization errors on some devices.
+* Resolved issue with missing icons on some devices.
+* Resolved issue with Wi-Fi info only updating on connection/disconnection.
+* Updated internal libraries.
 </details>
 
 ### Version 4.78 (Released 4/28/2023)
 * Code optimizations and enhancements.
 * Resolved force closes when phone permission was not granted on some older devices.
-* Resolved issue with incorrect 5G-NR band reporting when connected to Hi3G n78.
+* Resolved issue with incorrect 5G-NR bands displayed on many devices due to Android bug.
 * Resolved issue with internal crash reporting library initialization errors on some devices.
 * Resolved issue with missing icons on some devices.
 * Resolved issue with Wi-Fi info only updating on connection/disconnection.
