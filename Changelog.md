@@ -7,6 +7,9 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress..
 
+_Beta 4.782b (7/xx/2023):_
+* Updated internal libraries.
+
 _Beta 4.781b (4/29/2023):_
 * Resolved issue with Hi3G 5G-NR n78 connections displaying improper band.
 * Resolved issue with web upload failures.
