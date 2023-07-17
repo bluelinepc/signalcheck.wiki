@@ -8,6 +8,7 @@ _Current alpha:_
 * Work in progress..
 
 _Beta 4.782b (7/xx/2023):_
+* Added 5G-NR timing advance (TA) support on Android 14+ devices.
 * Updated internal libraries.
 
 _Beta 4.781b (4/29/2023):_
