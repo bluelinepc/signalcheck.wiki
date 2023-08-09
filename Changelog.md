@@ -14,6 +14,7 @@ _Current alpha:_
 * Resolved issue with stale Wi-Fi info being displayed after disconnection.
 * Resolved various memory leaks.
 * Updated internal libraries.
+* Updated target API to Android 14.
 
 _Beta 4.781b (4/29/2023):_
 * Resolved issue with Hi3G 5G-NR n78 connections displaying improper band.
