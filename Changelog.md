@@ -12,7 +12,7 @@ _Current alpha:_
 * Resolved issue with internal error related to preferences initialization.
 * Resolved issue with invalid ServiceState data on dual SIM devices.
 * Resolved issue with stale Wi-Fi info being displayed after disconnection.
-* Resolved minor memory leak related to pending web count display.
+* Resolved various memory leaks.
 * Updated internal libraries.
 
 _Beta 4.781b (4/29/2023):_
