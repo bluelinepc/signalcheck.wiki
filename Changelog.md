@@ -5,6 +5,9 @@
 These releases are limited to a small group of selected users.
 
 _Current alpha:_
+* Work in progress...
+
+_Beta 4.783b (8/9/2023):_
 * Added display of 5G-NR timing advance (TA) value on Android 14+ devices.
 * Improved Android 14 compatibility.
 * Resolved issue with cells identified as PCI 0 being excluded from web uploads.
@@ -12,7 +15,7 @@ _Current alpha:_
 * Resolved issue with internal error related to preferences initialization.
 * Resolved issue with invalid ServiceState data on dual SIM devices.
 * Resolved issue with stale Wi-Fi info being displayed after disconnection.
-* Resolved various memory leaks.
+* Resolved several memory leaks.
 * Updated internal libraries.
 * Updated target API to Android 14.
 
