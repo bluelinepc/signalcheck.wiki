@@ -10,6 +10,7 @@ _Current alpha:_
 _Beta 4.783b (8/19/2023):_
 * Resolved issue with internal error related to web upload processing when app is in background.
 * Resolved issue with missing web upload notifications when app is in background.
+* Resolved issue with multiple instances appearing in the recent apps list on Android 14 devices.
 * Updated internal libraries.
 
 _Beta 4.782b (8/14/2023):_
