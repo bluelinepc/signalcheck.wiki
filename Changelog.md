@@ -7,6 +7,9 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.81b (8/29/2023):_
+* Resolved force closes on Android 14 when location permission not granted and background service is enabled.
+
 _Beta 4.79b (8/21/2023):_
 * Align with public release.
 * Resolved issue with inconsistent appearance in recent apps list.
