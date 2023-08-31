@@ -6,37 +6,10 @@ These releases are limited to a small group of selected users.
 
 _Current alpha:_
 * Work in progress...
-
-_Beta 4.81b (8/29/2023):_
-* Resolved force closes on Android 14 when location permission not granted and background service is enabled.
-
-_Beta 4.79b (8/21/2023):_
-* Align with public release.
-* Resolved issue with inconsistent appearance in recent apps list.
-
-_Beta 4.783b (8/19/2023):_
-* Resolved issue with internal error related to web upload processing when app is in background.
-* Resolved issue with missing web upload notifications when app is in background.
-* Resolved issue with multiple instances appearing in the recent apps list on Android 14 devices.
-* Updated internal libraries.
-
-_Beta 4.782b (8/14/2023):_
-* Added display of 5G-NR timing advance (TA) value on Android 14+ devices.
-* Improved Android 14 compatibility.
-* Resolved issue with cells identified as PCI 0 being excluded from web uploads.
-* Resolved issue with force closes upon launch on some Android 14 devices.
-* Resolved issue with internal error related to preferences initialization.
-* Resolved issue with invalid ServiceState data on dual SIM devices.
-* Resolved issue with secondary provider names missing on some dual SIM devices.
-* Resolved issue with stale Wi-Fi info being displayed after disconnection.
-* Resolved several memory leaks.
-* Updated internal libraries.
-* Updated target API to Android 14.
-
-_Beta 4.781b (4/29/2023):_
-* Resolved issue with Hi3G 5G-NR n78 connections displaying improper band.
-* Resolved issue with web upload failures.
 </details>
+
+### Version 4.81 (Released 8/29/2023)
+* Resolved force closes on Android 14 when location permission not granted and background service is enabled.
 
 ### Version 4.79 (Released 8/21/2023)
 * Added display of 5G-NR timing advance (TA) value on Android 14+ devices.
