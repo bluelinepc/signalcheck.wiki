@@ -9,6 +9,7 @@ _Current alpha:_
 
 _Beta 4.811b (Released 9/13/2023):_
 * Added accent colors for additional wireless providers.
+* Code optimizations and enhancements.
 * Resolved force closes upon launch on some Android 14 devices when some permissions are not granted.
 * Resolved force closes when saving invalid site notes on some devices.
 * Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
