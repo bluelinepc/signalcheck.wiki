@@ -55,6 +55,13 @@ SignalCheck only requests permissions that are absolutely necessary for app func
 </details>
 
 <details>
+<summary>Why is my device displaying a 5G icon, but SignalCheck is not showing a 5G connection?</summary>
+
+The system 5G icon you are seeing is not technically accurate; it is basically a marketing ploy. Most major providers are displaying the "5G" icon when connected to a site that has 5G available, but does NOT guarantee that your device is actually connected to 5G at that moment. In my opinion, it is very misleading, but it's up to consumers to fight that battle. SignalCheck is very likely showing you the true details of your connection, no matter what the system icon is showing. It has been like this for several years; below is a link to an article from 2019 that discusses it further:
+https://www.lightreading.com/mobile/5g/your-5g-icon-is-virtually-meaningless/a/d-id/751238
+</details>
+
+<details>
 <summary>Why is the Base Station Location (BSL) missing or showing the wrong address?</summary>
 
 This is a SignalCheck Pro feature available on CDMA devices. CDMA 1X base stations broadcast a latitude and longitude that is designed to represent the site’s location. SignalCheck takes this information and geocodes it into a street address, displaying it in the BSL field. Clicking on this address will bring up a map with the location pinpointed. However, some cellular providers do not set the coordinates to the exact site location.
