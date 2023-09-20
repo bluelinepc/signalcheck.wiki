@@ -7,6 +7,10 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.82b (Released 9/19/2023):_
+* Align with public release.
+* Adjusted accent colors for some wireless providers.
+
 _Beta 4.811b (Released 9/13/2023):_
 * Added accent colors for additional wireless providers.
 * Code optimizations and enhancements.
@@ -14,6 +18,13 @@ _Beta 4.811b (Released 9/13/2023):_
 * Resolved force closes when saving invalid site notes on some devices.
 * Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
 </details>
+
+### Version 4.82 (Released 9/19/2023)
+* Added accent colors for additional wireless providers.
+* Code optimizations and enhancements.
+* Resolved force closes upon launch on some Android 14 devices when some permissions are not granted.
+* Resolved force closes when saving invalid site notes on some devices.
+* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
 
 ### Version 4.81 (Released 8/29/2023)
 * Resolved force closes on Android 14 when location permission not granted and background service is enabled.
