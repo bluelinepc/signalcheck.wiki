@@ -7,7 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
-_Beta 4.82b (Released 9/23/2023):_
+_Beta 4.821b (Released 9/23/2023):_
 * Added option to control LTE TA display when reported value is 0.
 * Added option to control LTE-TDD TA correction.
 * Resolved issue with invalid LTE data displayed on some devices.
