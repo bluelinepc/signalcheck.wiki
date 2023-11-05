@@ -7,6 +7,10 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.823b (Released 11/4/2023):_
+* Adjusted Dish Wireless 5G-NR site notes to be unique per sector (instead of per site) until proper site note linking can be implemented. Previously logged Dish Wireless note entries may be incorrect.
+* Updated internal libraries.
+
 _Beta 4.822b (Released 9/29/2023):_
 * Improved workaround for invalid LTE data reported by some devices.
 
