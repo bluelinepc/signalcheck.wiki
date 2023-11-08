@@ -7,6 +7,11 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.824b (Released 11/8/2023):_
+* Additional adjustments to Dish Wireless 5G-NR site note workaround implemented in 4.823b; Dish notes are still unique per sector.
+* Adjusted option to control TA display when reported value is 0; now includes LTE and NR TA.
+* Improved identification of unregistered 5G-NR cells.
+
 _Beta 4.823b (Released 11/4/2023):_
 * Adjusted Dish Wireless 5G-NR site notes to be unique per sector (instead of per site) until proper site note linking can be implemented. Previously logged Dish Wireless note entries may be incorrect.
 * Updated internal libraries.
