@@ -25,12 +25,12 @@ _Beta 4.823b (Released 11/4/2023):_
 * Updated internal libraries.
 
 _Beta 4.822b (Released 9/29/2023):_
-* Improved workaround for invalid LTE data reported by some devices.
+* Improved workaround for invalid LTE data reported by some Motorola Edge devices.
 
 _Beta 4.821b (Released 9/23/2023):_
 * Added option to control LTE TA display when reported value is 0.
 * Added option to control LTE-TDD TA correction.
-* Resolved issue with invalid LTE data displayed on some devices.
+* Resolved issue with invalid LTE data displayed on some Motorola Edge devices.
 
 _Beta 4.82b (Released 9/19/2023):_
 * Align with public release.
