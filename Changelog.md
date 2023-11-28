@@ -7,6 +7,13 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.825b (Released 11/28/2023):_
+* Improved collection of diagnostics on devices with restricted permissions.
+* Resolved force closes on Android 10+ devices when location permission was not granted.
+* Resolved force closes on Android 14 devices when background service was enabled but location permission was not granted.
+* Resolved issue with blank display on devices with restricted permissions.
+* Resolved issue with invalid 5G-NR data displayed on some Motorola Edge devices.
+
 _Beta 4.824b (Released 11/8/2023):_
 * Additional adjustments to Dish Wireless 5G-NR site note workaround implemented in 4.823b; Dish notes are still unique per sector.
 * Adjusted option to control TA display when reported value is 0; now includes LTE and NR TA.
