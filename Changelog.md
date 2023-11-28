@@ -9,8 +9,9 @@ _Current alpha:_
 
 _Beta 4.825b (Released 11/28/2023):_
 * Improved collection of diagnostics on devices with restricted permissions.
-* Resolved force closes on Android 10+ devices when location permission was not granted.
-* Resolved force closes on Android 14 devices when background service was enabled but location permission was not granted.
+* Resolved force closes on Android 10+ devices when Location permission was not granted.
+* Resolved force closes on Android 14 devices when "Allow all the time" Location permission was not granted but the app was configured to launch at device boot.
+* Resolved force closes on Android 14 devices when Location permission was not granted but app background service was enabled.
 * Resolved issue with blank display on devices with restricted permissions.
 * Resolved issue with invalid 5G-NR data displayed on some Motorola Edge devices.
 
