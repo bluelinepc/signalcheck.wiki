@@ -264,6 +264,10 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Updated selected Sprint / T-Mobile PLMN labels.</li>
 </ul>
 
+### Older releases
+<details>
+  <summary>Click to expand</summary>
+
 ### Version 4.64 (Released 12/25/2020)
 <ul>
 <li>Added 5G-NR signal strength to widget. (Pro)</li>
@@ -391,16 +395,12 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with screen padding not working with GSM-based connections. (Pro)</li>
 </ul>
 
-### Older releases
-<details>
-  <summary>Click to expand</summary>
-
-**Version 4.551 (Released 12/1/2019)**
+### Version 4.551 (Released 12/1/2019)
 <ul>
 <li>Resolved issue with missing data on Android 10 devices.</li>
 </ul>
 
-**Version 4.55 (Released 11/29/2019)**
+### Version 4.55 (Released 11/29/2019)
 <ul>
 <li>Added limited recognition of 802.11ax Wi-Fi connections.</li>
 <li>Added option to add padding to the left and right borders of the main screen. (Pro)</li>
@@ -413,7 +413,7 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with missing WCDMA data on certain devices.</li>
 </ul>
 
-**Version 4.54 (Released 7/12/2019)**
+### Version 4.54 (Released 7/12/2019)
 <ul>
 <li>Added in-app purchase functionality for voluntary contributions.</li>
 <li>Changed imperial LTE TA distance units to display miles instead of feet.</li>
@@ -423,7 +423,7 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved various force closes related to starting and exiting the app.</li>
 </ul>
 
-**Version 4.532 (Released 6/5/2019)**
+### Version 4.532 (Released 6/5/2019)
 <ul>
 <li>Added ability to look up network registrant by clicking on IP address. (Pro)</li>
 <li>Added additional information to Logger Statistics screen. (Pro)</li>
@@ -441,7 +441,7 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Updated help screen.</li>
 </ul>
 
-**Version 4.52 (Released 4/18/2019)**
+### Version 4.52 (Released 4/18/2019)
 <ul>
 <li>Added FirstNet PLMN ID.</li>
 <li>Added indicator for Sprint LTE band 41 small cells that also may appear as Mini-Macro.</li>
@@ -462,7 +462,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with missing provider database on Android 9.0 devices.</li>
 <li>Resolved issue with missing WCDMA data on newer devices.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.51 (Released 12/30/2018):</strong></span></p>
+
+### Version 4.51 (Released 12/30/2018)
 <ul>
 <li>Added additional indicators for AT&amp;T LTE band 14 FirstNet cells.</li>
 <li>Added icon to indicate when Wi-Fi calling is active. (Pro)</li>
@@ -482,7 +483,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with some Sprint LTE band 41 cells showing improper MM and SC indicators.</li>
 <li>Updated PLMN 310580 to Inland Cellular.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.49 (Released 10/26/2018):</strong></span></p>
+
+### Version 4.49 (Released 10/26/2018)
 <ul>
 <li>Added indicators for AT&amp;T LTE band 14 FirstNet cells.</li>
 <li>Added indicators for Clearwire LTE band 41 third carriers.</li>
@@ -502,7 +504,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with invalid LTE neighbor cell displaying with PCI 0 and 0 dBm. (Pro)</li>
 <li>Updated references to new domain (signalcheck.app).</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.48 (Released 2/24/2018):</strong></span></p>
+
+### Version 4.48 (Released 2/24/2018)
 <ul>
 <li>Added additional indicators for Sprint LTE band 41 Magic Box cells (up to 0FC).</li>
 <li>Internal development changes.</li>
@@ -511,7 +514,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with CDMA BSL display failing on certain Android 8.0 devices. (Pro)</li>
 <li>Resolved issue with missing Wi-Fi data on Android 8.1 when location permission was not requested.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.47 (Released 12/15/2017):</strong></span></p>
+
+### Version 4.47 (Released 12/15/2017)
 <ul>
 <li>Added additional indicators for AT&amp;T LTE band 2, 4, 5, 12, 17, and 30 cells.</li>
 <li>Added additional indicators for Sprint CDMA Airave cells.</li>
@@ -530,7 +534,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with CDMA BSL display failing on Android 8.1. (Pro)</li>
 <li>Resolved issue with missing signal information on GSM devices reporting 99% BER.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.46 (Released 9/20/2017):</strong></span></p>
+
+### Version 4.46 (Released 9/20/2017)
 <ul>
 <li>Added additional indicators for Sprint LTE band 41 Airave/S1000 cells.</li>
 <li>Added additional indicators for Sprint LTE band 41 Magic Box cells (up to 0EF).</li>
@@ -541,7 +546,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with IWLAN signal strength missing from notification icon. (Pro)</li>
 <li>Updated provider database.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.45 (Released 9/1/2017):</strong></span></p>
+
+### Version 4.45 (Released 9/1/2017)
 <ul>
 <li>Added &#8220;Maximum&#8221; notification icon priority. (Pro)</li>
 <li>Added notification icons for Airave 1X connections. (Pro)</li>
@@ -557,7 +563,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with Sprint Airave/800 indicators displaying improperly.</li>
 <li>Resolved issue with status bar notification priority preference not working. (Pro)</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.44 (Released 7/21/2017):</strong></span></p>
+
+### Version 4.44 (Released 7/21/2017)
 <ul>
 <li>Added donation link to About screen.</li>
 <li>Added feature to add current location to a site note. (Pro)</li>
@@ -579,7 +586,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with misidentified Sprint LTE band 25 10&#215;10 sites in certain areas.</li>
 <li>Resolved issue with unreliable CDMA 1X BSL and Site Note displayed in the notification pulldown when a call is in progress. (Pro)</li>
 </ul>
-<p><strong><span style="text-decoration: underline;">Version 4.43 (Released 6/29/2017):</span></strong></p>
+
+### Version 4.43 (Released 6/29/2017)
 <ul>
 <li>Added automatic site note correlation between Verizon B2/B4/B13 LTE sites. (Pro)</li>
 <li>Added Change Log display on first app launch.</li>
@@ -613,7 +621,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Updated help screen.</li>
 <li>Updated launcher icon to material and round designs.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.31 (Released 4/10/2016):</strong></span></p>
+
+### Version 4.31 (Released 4/10/2016)
 <ul>
 <li>Added additional indicators for nTelos LTE band 41 and T-Mobile LTE band 4.</li>
 <li>Added broadcast intents to toggle Background Service, Location Service, and Site Logger through third-party apps (i.e. Tasker). (Pro)</li>
@@ -635,7 +644,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with missing LTE identity data when CDMA 1X connection is also present.</li>
 <li>Resolved issue with notification icon occasionally appearing as blank square on Android 5+. (Pro)</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.29 (Released 11/7/2015):</strong></span></p>
+
+### Version 4.29 (Released 11/7/2015)
 <ul>
 <li>Added indicators for Boost Mobile and Virgin Mobile LTE bands 25, 26, and 41.</li>
 <li>Added indicators for Boost Mobile and Virgin Mobile LTE second carriers.</li>
@@ -655,7 +665,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with occasional false alerts/indicators when LTE PLMN changes. (Pro)</li>
 <li>Updated RootTools library. (Pro)</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.28 (Released 5/13/2015):</strong></span></p>
+
+### Version 4.28 (Released 5/13/2015)
 <ul>
 <li>Added additional indicators for AT&amp;T LTE bands 2, 4, and 17, including DAS and small cells.</li>
 <li>Added icon to indicate when telephone calls are unavailable. (Pro)</li>
@@ -677,7 +688,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with missing/invalid LTE identity data.</li>
 <li>Resolved issue with Site Logger ignoring CDMA 1X sites with a missing/invalid BSL. (Pro)</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.27 (Released 12/22/2014):</strong></span></p>
+
+### Version 4.27 (Released 12/22/2014)
 <ul style="list-style-type: disc;">
 <li>Added ability to backup and import Logger databases. (Pro)</li>
 <li>Added additional indicators for AT&amp;T LTE bands 4, 17, 4 DAS, and 17 DAS.</li>
@@ -709,7 +721,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with stale LTE GCI display.</li>
 <li>Updated provider database.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.261 (Released 10/26/2014):</strong></span></p>
+
+### Version 4.261 (Released 10/26/2014)
 <ul>
 <li>Added display of frequency class for recognized LTE bands (i.e. &#8220;LTE 800&#8221;) on the main screen.</li>
 <li>Added display of primary scrambling code (PSC) for GSM sites.</li>
@@ -730,7 +743,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Sprint LTE band 41 sites that were not Clearwire sites will share user notes with co-located B25 sites. (Pro)</li>
 <li>Updated provider database.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.251 (Released 8/13/2014):</strong></span></p>
+
+### Version 4.251 (Released 8/13/2014)
 <ul>
 <li>Added indicators for AT&amp;T LTE bands 2, 4, 5, 17, and 17 DAS.</li>
 <li>Added site notes to notification pulldown. (Pro)</li>
@@ -745,7 +759,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Updated GSM provider database.</li>
 <li>Disabled support for Android 2.2.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.243 (Released 4/22/2014):</strong></span></p>
+
+### Version 4.243 (Released 4/22/2014)
 <ul>
 <li>Improved reliability of LTE site note database entries. (Pro)</li>
 <li>Resolved force closes when certain Site Hint options are enabled. (Pro)</li>
@@ -758,7 +773,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with Sprint users in Shentel and former US Cellular service areas seeing false indications of LTE band 26.</li>
 <li>Final version for Android 2.2 devices.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.24 (Released 4/14/2014):</strong></span></p>
+
+### Version 4.24 (Released 4/14/2014)
 <ul>
 <li>Added ability for the widget to launch system shortcuts directly. (Pro)</li>
 <li>Added ability for users to add notes to LTE (if GCI is identified), 1X, and GSM sites. (Pro)</li>
@@ -796,7 +812,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Some system shortcuts will now be hidden on unsupported devices. (Pro)</li>
 <li>Updated GSM provider database.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.22 (Released 1/4/2014):</strong></span></p>
+
+### Version 4.22 (Released 1/4/2014)
 <ul>
 <li>Added release date to About screen.</li>
 <li>Added Samsung &#8220;Hidden Menu&#8221; back to System Shortcuts. (Pro)</li>
@@ -806,7 +823,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with no connection showing when in LTE-only mode.</li>
 <li>Updated GSM provider database.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.21 (Released 12/25/2013):</strong></span></p>
+
+### Version 4.21 (Released 12/25/2013)
 <ul>
 <li>Added display of last known LTE cell information when Show Hidden Data is enabled and LTE connection is lost. (Pro)</li>
 <li>Added LTE cell information and mobile data connection status to the expandable notification on Android 4.1+ devices. (Pro)</li>
@@ -822,7 +840,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with LTE CQI display.</li>
 <li>Updated a small number of Verizon entries in the CDMA provider database.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.19 (Released 12/10/2013):</strong></span></p>
+
+### Version 4.19 (Released 12/10/2013)
 <ul>
 <li>Added Android 4.0-style action bar for devices running older OS versions.</li>
 <li>Added display of mobile data connection status and mobile data traffic activity to action bar.</li>
@@ -840,7 +859,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with missing provider name for some Samsung LTE users.</li>
 <li>Updated a small number of Cricket entries in the CDMA provider database.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.18 (Released 11/14/2013):</strong></span></p>
+
+### Version 4.18 (Released 11/14/2013)
 <ul>
 <li>Added display of LTE CQI (channel quality indicator), if available.</li>
 <li>Added display of LTE TAC (tracking area code), if available.</li>
@@ -850,13 +870,15 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with provider name missing from main notification pulldown when on 1X and roaming. (Pro)</li>
 <li>Resolved issue with invalid LTE SNR display on some devices.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.171 (Released 11/6/2013):</strong></span></p>
+
+### Version 4.171 (Released 11/6/2013)
 <ul>
 <li>Removed Sprint LTE &#8220;Band 41&#8221; labels due to inaccuracies. Feature will be re-added in a future release.</li>
 <li>Resolved issue with BSL continuing to display after connection is lost. (Pro)</li>
 <li>Resolved issue with missing LTE GCI and frequency information on HTC devices running Sense 5.5.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.17 (Released 10/26/2013):<br /></strong></span></p>
+
+### Version 4.17 (Released 10/26/2013):<br /></strong></span></p>
 <ul>
 <li>Added dBm-only option for CDMA 1X status bar icon. (Pro)</li>
 <li>Added option to hide main status bar icon when 1X status bar icon is enabled and active connection is 1X. (Pro)</li>
@@ -874,11 +896,13 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with invalid/missing signal information on some newer devices.</li>
 <li>Resolved issue with &#8220;Unknown&#8221; provider display while showing LTE PLMN 31000.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.14 (Released 9/6/2013):</strong></span></p>
+
+### Version 4.14 (Released 9/6/2013)
 <ul>
 <li>Resolved issues with invalid/missing EV-DO and LTE information on some devices that was introduced in Version 4.13.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.13 (Released 9/5/2013):</strong></span></p>
+
+### Version 4.13 (Released 9/5/2013)
 <ul>
 <li>Added hex value of BID on main display.</li>
 <li>Corrected LTE sector ID fields to display as &#8220;GCI&#8221; (Global Cell Identity) instead of &#8220;Serving Cell&#8221; or &#8220;CID&#8221;.</li>
@@ -886,7 +910,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Resolved issue with incorrect BSL address cache entries. (Pro)</li>
 <li>Updated numerous entries in the CDMA and EV-DO provider databases.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.09 (Released 8/18/2013):</strong></span></p>
+
+### Version 4.09 (Released 8/18/2013)
 <ul>
 <li><span style="color: #0000ee;"><span style="color: #333333;">Added caching of BSL addresses; geocoding server will only be queried if the BSL is &#8220;new&#8221; to that device.  BSL addresses that are &#8220;new&#8221; will be cached and displayed in bold the first time. (Pro)</span></span></li>
 <li><span style="color: #0000ee;"><span style="color: #333333;">Added ability for rooted Android 4.2+ devices to utilize the Reset Data Connection feature. (Pro)</span> </span></li>
@@ -903,7 +928,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Simplified BSL display when address is not cached and geocoding server is unavailable. (Pro)</li>
 <li>Updated hundreds of entries in the provider database.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.06 (Released 7/27/2013):</strong></span></p>
+
+### Version 4.06 (Released 7/27/2013)
 <ul>
 <li>Added LTE connection frequencies on HTC devices.</li>
 <li>Added menu shortcut to hidden system menu on Samsung devices. (Pro)</li>
@@ -918,7 +944,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Updated help screen to reference the <a title="SignalCheck Help / FAQ" href="/signalcheck/help/">online FAQ</a> page.</li>
 <li>Updated LTE CID field to display in hex format.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 4.03 (Released 6/20/2013):</strong></span></p>
+
+### Version 4.03 (Released 6/20/2013)
 <ul>
 <li>Added options to allow users to select any notification tone on their device for alerts. (Pro)</li>
 <li>Added status bar icons for Sprint 1xRTT 800MHz SMR service. (Pro)</li>
@@ -927,21 +954,25 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Improved handling of Sprint 1xRTT 800MHz SMR status while on a telephone call.</li>
 <li>Disabled support for Android 2.1.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 3.17 (Released 6/29/2013)</strong></span></p>
+
+### Version 3.17 (Released 6/29/2013)</strong></span></p>
 <ul>
 <li>Resolved issues introduced in Versions 3.14-3.15 on GSM devices. (Lite)</li>
 <li>Final version for Android 2.1 devices.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 3.16 (6/28/2013)</strong></span></p>
+
+### Version 3.16 (6/28/2013)</strong></span></p>
 <ul>
 <li>Released as Lite version only.</li>
 <li>Temporarily removed features added in Versions 3.14-3.15 due to issues on GSM devices. (Lite)</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 3.15 (6/14/2013)</strong></span></p>
+
+### Version 3.15 (6/14/2013)</strong></span></p>
 <ul>
 <li>Resolved force closes when using the 1X notification icon. (Pro)</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 3.14 (6/14/2013)</strong></span></p>
+
+### Version 3.14 (6/14/2013)</strong></span></p>
 <ul>
 <li>Resolved issue with Sprint 1xRTT 800MHz SMR alerts not working. (Pro)</li>
 <li>Resolved issue with Reset Data Connection button displaying at the top of the screen on GSM devices. (Pro)</li>
@@ -951,7 +982,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li><span style="line-height: 13px;">Adjusted layout to prevent scrollbar on 4&#8243; screens in most circumstances.</span></li>
 <li>Added error display and help screen to notify user when BSL geocoding is failing. (Pro)</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 3.09 (5/15/2013):</strong></span></p>
+
+### Version 3.09 (5/15/2013)
 <ul>
 <li><span style="line-height: 13px;">Resolved issue with &#8220;null&#8221; appearing after the LTE SNR reading on some devices.</span></li>
 <li>Resolved issue with SignalCheck not launching automatically at boot in certain situations. (Pro)</li>
@@ -961,7 +993,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Added address text to BSL marker in Google Maps. (Pro)</li>
 <li>Special thanks to <a title="S4GRU" href="http://S4GRU.com" target="_blank" rel="noopener noreferrer">S4GRU</a> for their tremendous support of SignalCheck from the beginning!</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 3.06 (4/13/2013):</strong></span></p>
+
+### Version 3.06 (4/13/2013)
 <ul>
 <li>Resolved some issues with false LTE readings on CM10.1 ROMs.</li>
 <li>Resolved issues with crashes caused by invalid latitude/longitude values. (Pro)</li>
@@ -972,12 +1005,14 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Alerts no longer require icons to be active. (Pro)</li>
 <li>1X icon no longer requires main icon to be active. (Pro)</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 3.03 (3/20/2013):</strong></span></p>
+
+### Version 3.03 (3/20/2013)
 <ul>
 <li>Most HTC devices running a stock ROM will now show the LTE Cell ID, regardless of Android version; may also work on HTC devices running custom ROMs.  <em>Huge thanks to lordsutch from <a title="S4GRU" href="http://S4GRU.com" target="_blank" rel="noopener noreferrer">S4GRU</a> for coming up with the code to handle this!</em></li>
 <li>Added option to display street address of CDMA 1X base station location (i.e. location of tower or sector; data varies depending on cellular provider). (Pro)</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 3.02 (2/27/2013):</strong></span></p>
+
+### Version 3.02 (2/27/2013)
 <ul>
 <li>Introduced LTE Cell ID display on *some* Android 4.2 devices. If device is capable, information will be displayed under LTE on main screen.</li>
 <li>Introduced user preference to select LTE alert sound. Will be expanded in future releases. (Pro)</li>
@@ -988,7 +1023,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>New distinct vibration pattern for LTE alerts. (Pro)</li>
 <li>Minor code optimizations and enhancements.</li>
 </ul>
-<p><strong><span style="text-decoration: underline;">Version 3.01 (2/18/2013):</span></strong></p>
+
+### Version 3.01 (2/18/2013)
 <ul>
 <li>Introduced brand new customizable main status bar icons. (Pro)</li>
 <li>Introduced a customizable secondary status bar icon for always-on 1X display. (Pro)</li>
@@ -1001,7 +1037,8 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Improved resolution of SignalCheck icon.</li>
 <li>Code optimizations and enhancements.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 2.13 (1/24/2013):</strong></span></p>
+
+### Version 2.13 (1/24/2013)
 <ul>
 <li>Added option to automatically run when device boots up. (Pro)</li>
 <li>Added option to keep screen on while SignalCheck is in the foreground. (Pro)</li>
@@ -1012,45 +1049,52 @@ _Beta 4.811b (Released 9/13/2023):_
 <li>Improved quality of data provided by BugSense automated crash reporting.</li>
 <li>Code enhancements and optimizations.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 2.09 (1/19/2013):</strong></span></p>
+
+### Version 2.09 (1/19/2013)
 <ul>
 <li>Improved compatibility checks for Advanced menu options. (Pro)</li>
 <li>Removed LTE cell information for Android 4.2 users due to crashes. Feature is still in development and will be added in the near future.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 2.08 (1/19/2013):</strong></span></p>
+### Version 2.08 (1/19/2013)
 <ul>
 <li>Resolved several issues on GSM devices.</li>
 <li>Fixed permissions problems for Jelly Bean users.</li>
 <li>Corrected math error with LTE readings.</li>
 <li>Added LTE cell information for Android 4.2 users. (Beta)</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 2.07 (1/14/2013):</strong></span></p>
+
+### Version 2.07 (1/14/2013)
 <ul>
 <li>Resolved force closes on GSM devices when receiving no signal.</li>
 <li>Fixed incorrect notification icon displaying on GSM devices on HSPA+ networks. (Pro)</li>
 <li>Fixed Mobile Network Settings shortcut.</li>
 <li>Minor code optimizations and enhancements.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 2.6 (1/10/2013):</strong></span></p>
+
+### Version 2.6 (1/10/2013)
 <ul>
 <li>Resolved several issues on GSM devices.</li>
 <li>Resolved force closes with Advanced shortcuts. (Pro)</li>
 <li>Added menu shortcut to Mobile Network Settings.</li>
 <li>Added BugSense automatic crash reporting tool.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 2.4 (1/6/2013):</strong></span></p>
+
+### Version 2.4 (1/6/2013)
 <ul>
 <li>Resolved several issues on GSM devices.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 2.2 (1/3/2013):</strong></span></p>
+
+### Version 2.2 (1/3/2013)
 <ul>
 <li>Resolved several issues on GSM devices.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 2.0 (1/2/2013):</strong></span></p>
+
+### Version 2.0 (1/2/2013)
 <ul>
 <li>First public release.</li>
 </ul>
-<p><span style="text-decoration: underline;"><strong>Version 1.x (2012)</strong></span></p>
+
+### Version 1.x (2012)</strong></span></p>
 <ul>
 <li>Private beta testing.</li>
 </ul>
