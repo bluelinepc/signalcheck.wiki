@@ -7,6 +7,11 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.826b (Released 11/29/2023):_
+* Code optimizations and enhancements.
+* Resolved force closes related to web entry count on main screen.
+* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
+
 _Beta 4.825b (Released 11/28/2023):_
 * Improved collection of diagnostics on devices with restricted permissions.
 * Resolved force closes on Android 10+ devices when Location permission was not granted.
