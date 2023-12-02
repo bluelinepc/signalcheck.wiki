@@ -7,6 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.827b (Released 12/1/2023):_
 * Code optimizations and enhancements.
 * Improved permission request notification when Location permission was not granted and Location Service was enabled.
 * Resolved force closes on Android 14 devices when Location permission was not granted and certain Preferences were toggled.
