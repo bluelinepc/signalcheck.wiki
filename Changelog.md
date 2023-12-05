@@ -7,7 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
-_Beta 4.827b (Released 12/5/2023):_
+_Beta 4.83b (Released 12/5/2023):_
 * Added required account management links to upload popup.
 * Align with public release.
 * Resolved force closes on Android 14 devices when background service launch was blocked.
