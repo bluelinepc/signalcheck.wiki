@@ -62,7 +62,7 @@ _Beta 4.811b (Released 9/13/2023):_
 ### Version 4.83 (Released 12/5/2023)
 * Added option to control LTE/NR TA display when reported value is 0.
 * Added option to control LTE-TDD TA correction.
-* Adjusted Dish Wireless 5G-NR site notes to be unique per sector (instead of per site) until proper site note linking can be implemented. Previously logged Dish Wireless note entries may be incorrect.
+* Adjusted Dish Wireless 5G-NR site notes to be unique per sector (instead of per site) until proper site note linking can be implemented. _Previously logged Dish Wireless note entries may be incorrect._
 * Code optimizations and enhancements.
 * Improved collection of diagnostics on devices with restricted permissions.
 * Improved identification of unregistered 5G-NR cells.
