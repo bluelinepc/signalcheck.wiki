@@ -59,6 +59,22 @@ _Beta 4.811b (Released 9/13/2023):_
 * Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
 </details>
 
+### Version 4.83 (Released 12/5/2023)
+* Added option to control LTE/NR TA display when reported value is 0.
+* Added option to control LTE-TDD TA correction.
+* Adjusted Dish Wireless 5G-NR site notes to be unique per sector (instead of per site) until proper site note linking can be implemented. Previously logged Dish Wireless note entries may be incorrect.
+* Code optimizations and enhancements.
+* Improved collection of diagnostics on devices with restricted permissions.
+* Improved identification of unregistered 5G-NR cells.
+* Improved permission request notification when Location permission was not granted and Location Service was enabled.
+* Resolved force closes on Android 10+ devices when Location permission not granted.
+* Resolved force closes on Android 14 devices when 'Allow all the time' Location permission not granted but the app was configured to launch at device boot.
+* Resolved force closes on Android 14 devices when background service launch was blocked.
+* Resolved issue with blank display on devices with restricted permissions.
+* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
+* Resolved issue with invalid LTE/NR data displayed on some Motorola Edge devices.
+* Updated internal libraries.
+
 ### Version 4.82 (Released 9/19/2023)
 * Added accent colors for additional wireless providers.
 * Code optimizations and enhancements.
