@@ -35,7 +35,7 @@ You can stop all collection of information by the Application by uninstalling th
 
 ## Data Retention Policy, Managing Your Information
 
-We will retain User Provided and Automatically Collected data submitted for technical support and debugging purposes. If you would like us to delete User Provided Data that you have provided via the Application, please uninstall the Application and contact us at support[at]signalcheck.app and we will respond in a reasonable time.
+We will retain User Provided and Automatically Collected data submitted for technical support and debugging purposes. If you would like us to delete User Provided Data that you have provided via the Application, please uninstall the Application and contact us at support[at]signalcheck.app and we will respond in a reasonable time. For removal of SignalCheck map account information, please see https://signalcheck.net/support/delete-account.
 
 
 
