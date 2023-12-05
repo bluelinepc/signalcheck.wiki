@@ -191,7 +191,7 @@ _Beta 4.811b (Released 9/13/2023):_
 ### Version 4.71 (Released 2/16/2022)
 <ul>
 <li>Added 5G-NR band/frequency status bar icons.</li>
-<li>Added &#8220;Band&#8221; status bar icon option to only display &#8220;n#&#8221;/&#8221;B#&#8221; when connected to NR/LTE.</li>
+<li>Added &#8220;Band&#8221; status bar icon option to only display &#8220;n#&#8221;/&#8221;B#&#8221; when connected to LTE/NR.</li>
 <li>Added new menu option for non-beta users to export web data for manual upload.</li>
 <li>Added non-standalone 5G-NR frequency information on some Android 12 devices.</li>
 <li>Added option to add suffix to exported log files.</li>
