@@ -7,56 +7,16 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
-_Beta 4.83b (Released 12/5/2023):_
-* Added required account management links to upload popup.
-* Align with public release.
-* Resolved force closes on Android 14 devices when background service launch was blocked.
-
-_Beta 4.827b (Released 12/1/2023):_
-* Code optimizations and enhancements.
-* Improved permission request notification when Location permission was not granted and Location Service was enabled.
-* Resolved force closes on Android 14 devices when Location permission was not granted and certain Preferences were toggled.
-
-_Beta 4.826b (Released 11/29/2023):_
-* Code optimizations and enhancements.
-* Resolved force closes related to web entry count on main screen.
-* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
-
-_Beta 4.825b (Released 11/28/2023):_
-* Improved collection of diagnostics on devices with restricted permissions.
-* Resolved force closes on Android 10+ devices when Location permission was not granted.
-* Resolved force closes on Android 14 devices when "Allow all the time" Location permission was not granted but the app was configured to launch at device boot.
-* Resolved force closes on Android 14 devices when Location permission was not granted but app background service was enabled.
-* Resolved issue with blank display on devices with restricted permissions.
-* Resolved issue with invalid 5G-NR data displayed on some Motorola Edge devices.
-
-_Beta 4.824b (Released 11/8/2023):_
-* Additional adjustments to Dish Wireless 5G-NR site note workaround implemented in 4.823b; Dish notes are still unique per sector.
-* Adjusted option to control TA display when reported value is 0; now includes LTE and NR TA.
-* Improved identification of unregistered 5G-NR cells.
-
-_Beta 4.823b (Released 11/4/2023):_
-* Adjusted Dish Wireless 5G-NR site notes to be unique per sector (instead of per site) until proper site note linking can be implemented. Previously logged Dish Wireless note entries may be incorrect.
+_Beta 4.831b (Released 3/22/2024):_
+* Added 5G-NR band to notification pulldown title.
+* Added option to disable street address geocoding when editing a site note; coordinates will populate instead.
+* Disabled logging of secondary SIM cells by default due to inconsistent accuracy; added beta option to enable if preferred.
+* Improved site note logging functionality.
+* Overhauled display functions to fully re-sync all information when reopening app or with swipe-down gesture.
+* Resolved issue with log import proceeding when log backup fails.
+* Resolved issue with some 5G-NR connections displaying improper band.
+* Resolved issue with some 5G-NR neighbor cells displaying improper band.
 * Updated internal libraries.
-
-_Beta 4.822b (Released 9/29/2023):_
-* Improved workaround for invalid LTE data reported by some Motorola Edge devices.
-
-_Beta 4.821b (Released 9/23/2023):_
-* Added option to control LTE TA display when reported value is 0.
-* Added option to control LTE-TDD TA correction.
-* Resolved issue with invalid LTE data displayed on some Motorola Edge devices.
-
-_Beta 4.82b (Released 9/19/2023):_
-* Align with public release.
-* Adjusted accent colors for some wireless providers.
-
-_Beta 4.811b (Released 9/13/2023):_
-* Added accent colors for additional wireless providers.
-* Code optimizations and enhancements.
-* Resolved force closes upon launch on some Android 14 devices when some permissions are not granted.
-* Resolved force closes when saving invalid site notes on some devices.
-* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
 </details>
 
 ### Version 4.83 (Released 12/5/2023)
