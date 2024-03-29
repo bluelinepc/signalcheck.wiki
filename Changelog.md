@@ -7,10 +7,14 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.833b (Released 3/29/2024):_
+* Code optimizations and enhancements.
+* Resolved issue with some 5G-NR connections displaying improper band.
+
 _Beta 4.832b (Released 3/27/2024):_
 * Added accent colors for additional wireless providers.
 * Improved identification of unregistered 5G-NR cells.
-* Resolved issue with some 5G-NR connections displaying improper band.
+* ~~Resolved issue with some 5G-NR connections displaying improper band.~~
 
 _Beta 4.831b (Released 3/22/2024):_
 * Added 5G-NR band to notification pulldown title.
