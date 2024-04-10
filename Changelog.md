@@ -7,6 +7,13 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.834b (Released 4/9/2024):_
+* Added debug logging of neighbor cell site note queries.
+* Code optimizations and enhancements.
+* Improved duplicate LTE GCI cleanup function; duplicates with the greater number of recorded connection 'hits' will now be kept.
+* Improved LTE PLMN identification on some devices.
+* Improved site note logging functionality.
+
 _Beta 4.833b (Released 3/29/2024):_
 * Code optimizations and enhancements.
 * Resolved issue with some 5G-NR connections displaying improper band.
