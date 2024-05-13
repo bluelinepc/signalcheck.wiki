@@ -7,6 +7,12 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.84b (Released 5/13/2024):_
+* Align with public release.
+* Code optimizations and enhancements.
+* Temporarily disabled beta option to disable logging of secondary SIM cells; was not working properly.
+* Updated internal libraries.
+
 _Beta 4.834b (Released 4/9/2024):_
 * Added debug logging of neighbor cell site note queries.
 * Code optimizations and enhancements.
@@ -34,6 +40,21 @@ _Beta 4.831b (Released 3/22/2024):_
 * Resolved issue with some 5G-NR neighbor cells displaying improper band.
 * Updated internal libraries.
 </details>
+
+### Version 4.84 (Released 5/13/2024)
+* Added 5G-NR band to notification pulldown title.
+* Added accent colors for additional wireless providers.
+* Added option to disable street address geocoding when editing a site note; coordinates will populate instead.
+* Code optimizations and enhancements.
+* Improved duplicate LTE GCI cleanup function; duplicates with the greater number of recorded connection 'hits' will now be kept.
+* Improved identification of unregistered 5G-NR cells.
+* Improved LTE PLMN identification on some devices.
+* Improved site note logging functionality.
+* Overhauled display functions to fully re-sync all information when reopening app or with swipe-down gesture.
+* Resolved issue with log import proceeding when log backup fails.
+* Resolved issue with some 5G-NR connections displaying improper band.
+* Resolved issue with some 5G-NR neighbor cells displaying improper band.
+* Updated internal libraries.
 
 ### Version 4.83 (Released 12/5/2023)
 * Added option to control LTE/NR TA display when reported value is 0.
