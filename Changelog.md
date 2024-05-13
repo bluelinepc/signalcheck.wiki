@@ -7,7 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
-_Beta 4.84b (Released 5/13/2024):_
+_Beta 4.841b (Released 5/13/2024):_
 * Align with public release.
 * Code optimizations and enhancements.
 * Temporarily disabled beta option to disable logging of secondary SIM cells; was not working properly.
@@ -41,7 +41,7 @@ _Beta 4.831b (Released 3/22/2024):_
 * Updated internal libraries.
 </details>
 
-### Version 4.84 (Released 5/13/2024)
+### Version 4.841 (Released 5/13/2024)
 * Added 5G-NR band to notification pulldown title.
 * Added accent colors for additional wireless providers.
 * Added option to disable street address geocoding when editing a site note; coordinates will populate instead.
