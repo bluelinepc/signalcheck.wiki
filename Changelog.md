@@ -7,6 +7,11 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.842b (Released 6/26/2024):_
+* Improved Android 15 compatibility.
+* Updated internal libraries.
+* Updated target API to Android 15.
+
 _Beta 4.841b (Released 5/13/2024):_
 * Align with public release.
 * Code optimizations and enhancements.
