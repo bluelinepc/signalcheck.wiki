@@ -7,6 +7,14 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.843b (Released 7/14/2024):_
+* Added option to log cells with missing/invalid PLMN (such as NSA 5G-NR cells).
+* Added option to display LTE info above 5G-NR info.
+* Added option to display site notes for NSA 5G-NR cells.
+* Code optimizations and enhancements.
+* Resolved issue with incorrect number of neighbor cells displayed when some cells were unknown.
+* Updated internal libraries.
+
 _Beta 4.842b (Released 6/26/2024):_
 * Improved Android 15 compatibility.
 * Updated internal libraries.
