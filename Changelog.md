@@ -7,6 +7,13 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.844b (Released 7/22/2024):_
+* Code optimizations and enhancements.
+* Improved data filtering for web uploads.
+* Overhauled Purchases module; more improvements still in progress.
+* Resolved issue with settings to log missing GCI/NCI/TAC/PLMN being ignored.
+* Resolved issue with some 5G-NR connections displaying improper band.
+
 _Beta 4.843b (Released 7/14/2024):_
 * Added option to log cells with missing/invalid PLMN (such as NSA 5G-NR cells).
 * Added option to display LTE info above 5G-NR info.
