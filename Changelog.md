@@ -7,6 +7,13 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.845b (Released 8/9/2024):_
+* Improved web upload notifications and logging.
+* Resolved issue with improper PLMN display with single-digit MNC.
+* Resolved issue with overlapping text when option to display LTE above 5G-NR is enabled.
+* Resolved issue with web upload processing of NSA 5G-NR data.
+* Updated internal libraries.
+
 _Beta 4.844b (Released 7/22/2024):_
 * Code optimizations and enhancements.
 * Improved data filtering for web uploads.
