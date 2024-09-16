@@ -7,6 +7,10 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.846b (Released 9/15/2024):_
+* Resolved issue with web upload processing of NSA 5G-NR data.
+* Updated internal libraries.
+
 _Beta 4.845b (Released 8/9/2024):_
 * Improved web upload notifications and logging.
 * Resolved issue with improper PLMN display with single-digit MNC.
