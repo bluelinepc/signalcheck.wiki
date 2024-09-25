@@ -5,7 +5,9 @@
 These releases are limited to a small group of selected users.
 
 _Current alpha:_
-* Work in progress...
+* Improved web data processing progress notifications.
+* Resolved issues with web data export function for non-beta versions.
+* Updated internal libraries.
 
 _Beta 4.846b (Released 9/15/2024):_
 * Resolved issue with web upload processing of NSA 5G-NR data.
