@@ -5,6 +5,10 @@
 These releases are limited to a small group of selected users.
 
 _Current alpha:_
+* Work in progress...
+
+_Beta 4.848b (Released 10/4/2024):_
+* Code optimizations and enhancements.
 * Improved web data processing progress notifications.
 * Resolved issues with web data export function for non-beta versions.
 * Updated internal libraries.
