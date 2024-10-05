@@ -7,6 +7,12 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.849b (Released 10/4/2024):_
+* Resolved issue with improper 5G-NR PLMN display with single-digit MNC.
+* Resolved issue with improper 5G-NR PLMN display when NR/LTE PLMNs did not match.
+* Resolved issue with missing 5G-NR data when sector display is enabled.
+* Resolved issue with saving 5G-NR site notes when NR/LTE PLMNs did not match.
+
 _Beta 4.848b (Released 10/4/2024):_
 * Code optimizations and enhancements.
 * Improved web data processing progress notifications.
