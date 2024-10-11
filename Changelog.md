@@ -7,6 +7,13 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.85b (Released 10/11/2024):_
+* Align with public release.
+* Improved web data processing progress notifications.
+* Resolved force closes impacting some GSM/LTE connections.
+* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
+* Updated provider database.
+
 _Beta 4.849b (Released 10/4/2024):_
 * Resolved issue with improper 5G-NR PLMN display with single-digit MNC.
 * Resolved issue with improper 5G-NR PLMN display when NR/LTE PLMNs did not match.
