@@ -64,6 +64,26 @@ _Beta 4.841b (Released 5/13/2024):_
 * Updated internal libraries.
 </details>
 
+### Version 4.85 (Released 10/12/2024)
+* Added option to log cells with missing/invalid PLMN (such as NSA 5G-NR cells).
+* Added option to display LTE info above 5G-NR info.
+* Added option to display site notes for NSA 5G-NR cells.
+* Code optimizations and enhancements.
+* Improved Android 15 compatibility.
+* Overhauled Purchases module.
+* Resolved force closes impacting some GSM/LTE connections.
+* Resolved issue with improper 5G-NR PLMN display when NR/LTE PLMNs did not match.
+* Resolved issue with improper PLMN display with single-digit MNCs.
+* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
+* Resolved issue with incorrect number of neighbor cells displayed when some cells were unknown.
+* Resolved issue with missing 5G-NR data when sector display is enabled.
+* Resolved issue with saving 5G-NR site notes when NR/LTE PLMNs did not match.
+* Resolved issue with settings to log missing GCI/NCI/TAC/PLMN being ignored.
+* Resolved issues with web data export function.
+* Updated internal libraries.
+* Updated provider database.
+* Updated target API to Android 15.
+
 ### Version 4.841 (Released 5/13/2024)
 * Added 5G-NR band to notification pulldown title.
 * Added accent colors for additional wireless providers.
