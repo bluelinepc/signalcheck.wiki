@@ -1,7 +1,7 @@
 These are elements within SignalCheck which do not work as well as they should, but the cause is out of our hands at the moment; Google or a device manufacturer needs to fix the issue. Some issues impact all users, some impact only certain Android versions, and some impact only certain devices.
 
 ### Android OS issues
-Please help raise awareness of these bugs to Google and the developers that maintain the Android operating system by adding a "**+1**" to each of the following entries on the official Android Issue Tracker. This only requires a click of the <img src="https://user-images.githubusercontent.com/7396888/207666885-e4421708-4293-48f7-880b-5cb16a4e0917.png" width="36" alt="+1"> icon on the top right of each issue page. This will increase the visibility of the bug report, which increases the likelihood of a faster resolution.
+Please help raise awareness of these bugs to Google and the developers that maintain the Android operating system by adding an upvote ("**+1**") to each of the following entries on the official Android Issue Tracker. This only requires a click of the <img src="https://user-images.githubusercontent.com/7396888/207666885-e4421708-4293-48f7-880b-5cb16a4e0917.png" width="36" alt="+1"> icon on the top right of each issue page. This will increase the visibility of the bug report, which increases the likelihood of a faster resolution.
 
 [**Issue 253539094**](https://issuetracker.google.com/issues/253539094) causes improper 5G-NR bands to be reported to SignalCheck.
 _The Android development team reported this was fixed in August 2023, but the problem continues to persist on nearly all devices. Please continue to provide feedback on the issue tracker in an attempt to get it investigated further._
