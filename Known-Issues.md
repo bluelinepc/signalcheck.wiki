@@ -3,7 +3,7 @@ These are elements within SignalCheck which do not work as well as they should, 
 ### Android OS issues
 Please help raise awareness of these bugs to Google and the developers that maintain the Android operating system by adding a "**+1**" to each of the following entries on the official Android Issue Tracker. This only requires a click of the <img src="https://user-images.githubusercontent.com/7396888/207666885-e4421708-4293-48f7-880b-5cb16a4e0917.png" width="36" alt="+1"> icon on the top right of each issue page. This will increase the visibility of the bug report, which increases the likelihood of a faster resolution.
 
-[**Issue 244063666**](https://issuetracker.google.com/issues/244063666) breaks several of the SignalCheck status bar icons on Android 13+, including the popular "Network Type and Signal Strength" icon.
+[**Issue 244063666**](https://issuetracker.google.com/issues/244063666) breaks several of the SignalCheck status bar icons on Android 13+, including the popular "Network Type and Signal Strength" icon. _The Android development team reported this was fixed in October 2024 and will be included in a future OS update. Please continue to upvote the issue until it is confirmed to be resolved, which could take several months._
 
 [**Issue 253539094**](https://issuetracker.google.com/issues/253539094) causes improper 5G-NR bands to be reported to SignalCheck.
 _The Android development team reported this was fixed in August 2023, but it still appears to persist. Please continue to provide feedback on the issue tracker in an attempt to get it investigated further._
