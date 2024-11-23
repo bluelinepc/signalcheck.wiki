@@ -7,6 +7,12 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.851b (Released 11/23/2024):_
+* Improved web data login/upload error handling.
+* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
+* Resolved issue with invalid 5G-NR CSI values displayed on some devices.
+* Updated internal libraries.
+
 _Beta 4.85b (Released 10/11/2024):_
 * Align with public release.
 * Improved web data processing progress notifications.
