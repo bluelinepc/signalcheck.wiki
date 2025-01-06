@@ -7,6 +7,13 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.852b (Released 1/6/2025):_
+* Code optimizations and enhancements.
+* Removed Sprint LTE cell identification features.
+* Resolved force closes related to notification permissions.
+* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
+* Updated internal libraries.
+
 _Beta 4.851b (Released 11/23/2024):_
 * Improved web data login/upload error handling.
 * Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
