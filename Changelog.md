@@ -7,6 +7,13 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress...
 
+_Beta 4.853b (Released 1/17/2025):_
+* Code optimizations and enhancements.
+* Resolved force closes introduced in 4.852b when LTE band is unidentified on some devices.
+* Resolved force closes related to out of memory errors.
+* Resolved force closes when attempting to access Google Play on incompatible devices.
+* Updated internal libraries.
+
 _Beta 4.852b (Released 1/6/2025):_
 * Code optimizations and enhancements.
 * Removed Sprint LTE cell identification features.
