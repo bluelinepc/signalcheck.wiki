@@ -36,63 +36,18 @@ _Beta 4.851b (Released 11/23/2024):_
 * Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
 * Resolved issue with invalid 5G-NR CSI values displayed on some devices.
 * Updated internal libraries.
-
-_Beta 4.85b (Released 10/11/2024):_
-* Align with public release.
-* Improved web data processing progress notifications.
-* Resolved force closes impacting some GSM/LTE connections.
-* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
-* Updated provider database.
-
-_Beta 4.849b (Released 10/4/2024):_
-* Resolved issue with improper 5G-NR PLMN display with single-digit MNC.
-* Resolved issue with improper 5G-NR PLMN display when NR/LTE PLMNs did not match.
-* Resolved issue with missing 5G-NR data when sector display is enabled.
-* Resolved issue with saving 5G-NR site notes when NR/LTE PLMNs did not match.
-
-_Beta 4.848b (Released 10/4/2024):_
-* Code optimizations and enhancements.
-* Improved web data processing progress notifications.
-* Resolved issues with web data export function for non-beta versions.
-* Updated internal libraries.
-
-_Beta 4.846b (Released 9/15/2024):_
-* Resolved issue with web upload processing of NSA 5G-NR data.
-* Updated internal libraries.
-
-_Beta 4.845b (Released 8/9/2024):_
-* Improved web upload notifications and logging.
-* Resolved issue with improper PLMN display with single-digit MNC.
-* Resolved issue with overlapping text when option to display LTE above 5G-NR is enabled.
-* Resolved issue with web upload processing of NSA 5G-NR data.
-* Updated internal libraries.
-
-_Beta 4.844b (Released 7/22/2024):_
-* Code optimizations and enhancements.
-* Improved data filtering for web uploads.
-* Overhauled Purchases module; more improvements still in progress.
-* Resolved issue with settings to log missing GCI/NCI/TAC/PLMN being ignored.
-* Resolved issue with some 5G-NR connections displaying improper band.
-
-_Beta 4.843b (Released 7/14/2024):_
-* Added option to log cells with missing/invalid PLMN (such as NSA 5G-NR cells).
-* Added option to display LTE info above 5G-NR info.
-* Added option to display site notes for NSA 5G-NR cells.
-* Code optimizations and enhancements.
-* Resolved issue with incorrect number of neighbor cells displayed when some cells were unknown.
-* Updated internal libraries.
-
-_Beta 4.842b (Released 6/26/2024):_
-* Improved Android 15 compatibility.
-* Updated internal libraries.
-* Updated target API to Android 15.
-
-_Beta 4.841b (Released 5/13/2024):_
-* Align with public release.
-* Code optimizations and enhancements.
-* Temporarily disabled beta option to disable logging of secondary SIM cells; was not working properly.
-* Updated internal libraries.
 </details>
+
+### Version 4.86 (Released 2/20/2025)
+* Code optimizations and enhancements.
+* Removed Sprint LTE cell identification features.
+* Resolved force closes related to notification permissions.
+* Resolved force closes related to out of memory errors.
+* Resolved force closes when attempting to access Google Play on incompatible devices.
+* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
+* Resolved issue with invalid 5G-NR CSI values displayed on some devices.
+* Resolved issue with notification remaining on screen after shutting down the app.
+* Updated internal libraries.
 
 ### Version 4.85 (Released 10/12/2024)
 * Added option to log cells with missing/invalid PLMN (such as NSA 5G-NR cells).
