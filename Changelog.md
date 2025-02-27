@@ -7,6 +7,9 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
+_Beta 4.861b (Released 2/26/2025):_
+* Resolved force closes related to error messages about service being unable to start.
+
 _Beta 4.86b (Released 2/20/2025):_
 * Align with public release.
 * Added popup on beta releases to request diagnostic username if missing.
