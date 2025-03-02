@@ -62,6 +62,13 @@ https://www.lightreading.com/mobile/5g/your-5g-icon-is-virtually-meaningless/a/d
 </details>
 
 <details>
+<summary>How can I disable certain alerts, such as the 5G Lost notification?</summary>
+You can enable/disable any notifications you want from the Android notifications settings screen for any app. The steps to access this screen varies by device, but in SignalCheck you can go to Preferences > Alerts > All Notification Settings and that will open it up. Disable the "5G Lost" notification (or any others that are enabled that you do not want) and that should resolve your issue.
+
+SAMSUNG USERS: For some reason, Samsung disabled the "Notification Categories" button by default in OneUI 6, but it can be easily re-enabled. Go to your device's Settings app, then choose Notifications > Advanced settings > Manage notification categories for each app. Enable that option. When you go back to the SignalCheck notification settings, you should then see a "Notification Categories" button at the bottom. Tap that, and you will have a lot of useful options that were hidden.
+</details>
+
+<details>
 <summary>Why is the Base Station Location (BSL) missing or showing the wrong address?</summary>
 
 This is a SignalCheck Pro feature available on CDMA devices. CDMA 1X base stations broadcast a latitude and longitude that is designed to represent the site’s location. SignalCheck takes this information and geocodes it into a street address, displaying it in the BSL field. Clicking on this address will bring up a map with the location pinpointed. However, some cellular providers do not set the coordinates to the exact site location.
