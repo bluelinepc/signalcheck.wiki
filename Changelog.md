@@ -7,6 +7,12 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
+_Beta 4.862b (Released 7/19/2025):_
+* Code optimizations and enhancements.
+* Improved Android 16 compatibility.
+* Updated internal libraries.
+* Updated target API to Android 16.
+
 _Beta 4.861b (Released 2/26/2025):_
 * Resolved force closes related to error messages about service being unable to start.
 
