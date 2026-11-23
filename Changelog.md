@@ -28,31 +28,6 @@ _Beta 4.86b (Released 2/20/2025):_
 * Align with public release.
 * Added popup on beta releases to request diagnostic username if missing.
 * Updated internal libraries.
-
-_Beta 4.855b (Released 2/3/2025):_
-* Resolved force closes introduced in 4.852b when LTE band is unidentified on some devices.
-* Resolved issue with notification remaining on screen after shutting down the app.
-* Updated internal libraries.
-
-_Beta 4.854b (Released 1/17/2025):_
-* Code optimizations and enhancements.
-* ~~Resolved force closes introduced in 4.852b when LTE band is unidentified on some devices.~~
-* Resolved force closes related to out of memory errors.
-* Resolved force closes when attempting to access Google Play on incompatible devices.
-* Updated internal libraries.
-
-_Beta 4.852b (Released 1/6/2025):_
-* Code optimizations and enhancements.
-* Removed Sprint LTE cell identification features.
-* Resolved force closes related to notification permissions.
-* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
-* Updated internal libraries.
-
-_Beta 4.851b (Released 11/23/2024):_
-* Improved web data login/upload error handling.
-* Resolved issue with incorrect 5G-NR bands displayed on some devices due to Android bug.
-* Resolved issue with invalid 5G-NR CSI values displayed on some devices.
-* Updated internal libraries.
 </details>
 
 ### Version 4.86 (Released 2/20/2025)
