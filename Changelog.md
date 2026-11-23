@@ -7,7 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
-_Beta 4.863b (Released 11/23/2026):_
+_Beta 4.864b (Released 11/23/2026):_
 * Code optimizations and enhancements.
 * Disabled support for Android 5-6.
 * Resolved issue with some band n66 connections appearing as n1 or n65.
