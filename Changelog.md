@@ -7,6 +7,14 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
+_Beta 4.863b (Released 11/23/2026):_
+* Code optimizations and enhancements.
+* Disabled support for Android 5-6.
+* Resolved issue with some band n66 connections appearing as n1 or n65.
+* Updated internal libraries.
+* Updated purchases module.
+* Updated target API to Android 17.
+
 _Beta 4.862b (Released 7/19/2025):_
 * Code optimizations and enhancements.
 * Improved Android 16 compatibility.
