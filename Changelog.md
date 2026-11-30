@@ -8,7 +8,7 @@ _Current alpha:_
 * Work in progress.
 
 _Beta 4.865b (Released 11/30/2026):_
-* Added option to log notes per-cell instead of per-site (Preferences > Logger Settings > Save Notes Per-Cell).
+* Added option to log notes per-cell instead of per-site _(Preferences > Logger Settings > Save Notes Per-Cell)_.
 * Code optimizations and enhancements.
 * Improved diagnostics submission routine.
 * Removed Wi-Fi capability requirement for installation.
