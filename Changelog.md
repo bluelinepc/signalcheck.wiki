@@ -7,6 +7,12 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
+_Beta 4.867b (Released 12/1/2026):_
+* Code optimizations and enhancements.
+* Resolved force closes related to out of memory errors.
+* Resolved force closes related to root functions.
+* Resolved memory leaks with Purchases module.
+
 _Beta 4.866b (Released 11/30/2026):_
 * ~~Resolved force closes related to root functions.~~
 * Resolved memory leaks with Purchases module.
