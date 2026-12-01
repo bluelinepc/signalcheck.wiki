@@ -7,6 +7,10 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
+_Beta 4.868b (Released 12/1/2026):_
+* Improved web data authentication flow to reduce app freezes.
+* Resolved issue with app update snackbar appearing behind bottom navigation buttons.
+
 _Beta 4.867b (Released 12/1/2026):_
 * Code optimizations and enhancements.
 * Resolved force closes related to out of memory errors.
