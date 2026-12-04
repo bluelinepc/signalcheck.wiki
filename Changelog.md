@@ -15,11 +15,11 @@ _Beta 4.867b (Released 12/1/2026):_
 * Code optimizations and enhancements.
 * Resolved force closes related to out of memory errors.
 * Resolved force closes related to root functions.
-* Resolved memory leaks with Purchases module.
+* Resolved memory leaks related to Purchases module.
 
 _Beta 4.866b (Released 11/30/2026):_
 * ~~Resolved force closes related to root functions.~~
-* Resolved memory leaks with Purchases module.
+* Resolved memory leaks related to Purchases module.
 
 _Beta 4.865b (Released 11/30/2026):_
 * Added option to log notes per-cell instead of per-site _(Preferences > Logger Settings > Save Notes Per-Cell)_.
