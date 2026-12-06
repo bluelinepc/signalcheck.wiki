@@ -7,6 +7,12 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
+_Beta 4.869b (Released 12/6/2026):_
+Code optimizations and enhancements.
+Resolved force closes related to Purchases module.
+Resolved issue with invalid icon references.
+Resolved issue with saving site notes for NR cells that do not have 12-bit sectors.
+
 _Beta 4.868b (Released 12/1/2026):_
 * Improved web data authentication flow to reduce app freezes.
 * Resolved issue with app update snackbar appearing behind bottom navigation buttons.
@@ -28,7 +34,7 @@ _Beta 4.865b (Released 11/30/2026):_
 * Removed Wi-Fi capability requirement for installation.
 * Reorganized Display Settings preferences.
 * ~~Resolved force closes related to root functions.~~
-* Resolved issue with saving site notes for NR cells that do not have 12-bit sectors.
+* ~~Resolved issue with saving site notes for NR cells that do not have 12-bit sectors.~~
 
 _Beta 4.864b (Released 11/23/2026):_
 * Code optimizations and enhancements.
