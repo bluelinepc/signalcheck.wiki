@@ -8,10 +8,10 @@ _Current alpha:_
 * Work in progress.
 
 _Beta 4.869b (Released 12/6/2026):_
-Code optimizations and enhancements.
-Resolved force closes related to Purchases module.
-Resolved issue with invalid icon references.
-Resolved issue with saving site notes for NR cells that do not have 12-bit sectors.
+* Code optimizations and enhancements.
+* Resolved force closes related to Purchases module.
+* Resolved issue with invalid icon references.
+* Resolved issue with saving site notes for NR cells that do not have 12-bit sectors.
 
 _Beta 4.868b (Released 12/1/2026):_
 * Improved web data authentication flow to reduce app freezes.
