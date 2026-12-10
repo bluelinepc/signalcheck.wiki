@@ -7,6 +7,13 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
+_Beta 4.869b (Released 12/10/2026):_
+* Added notification to show in-progress status of log exports.
+* Optimized notification routines.
+* Overhauled log database routines.
+* Resolved force closes and issues related to Purchases module.
+* Resolved issue with improperly formatted NCI values in exported logs.
+
 _Beta 4.869b (Released 12/6/2026):_
 * Code optimizations and enhancements.
 * Resolved force closes related to Purchases module.
