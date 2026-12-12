@@ -7,6 +7,13 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
+_Beta 4.872b (Released 12/12/2026):_
+* Code optimizations and enhancements.
+* Improved diagnostics routines.
+* Improved IP address lookup routine.
+* Overhauled widget routine.
+* Resolved issue with app update snackbar displaying improperly.
+
 _Beta 4.871b (Released 12/10/2026):_
 * Added notification to show in-progress status of log exports.
 * Optimized notification routines.
