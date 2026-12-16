@@ -257,6 +257,10 @@ _Beta 4.86b (Released 2/20/2025):_
 <li>Updated target API to Android 13.
 </ul>
 
+### Older releases
+<details>
+  <summary>Click to expand</summary>
+
 ### Version 4.71 (Released 2/16/2022)
 <ul>
 <li>Added 5G-NR band/frequency status bar icons.</li>
@@ -363,10 +367,6 @@ _Beta 4.86b (Released 2/20/2025):_
 <li>Updated Clearwire provider labels to display as Sprint.</li>
 <li>Updated selected Sprint / T-Mobile PLMN labels.</li>
 </ul>
-
-### Older releases
-<details>
-  <summary>Click to expand</summary>
 
 ### Version 4.64 (Released 12/25/2020)
 <ul>
