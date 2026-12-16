@@ -7,6 +7,15 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
+_Beta 4.873b (Released 12/16/2026):_
+* Code optimizations and enhancements.
+* Improved location routines.
+* Improved permissions routines.
+* Improved web login credential storage. [** Users will need to sign in again.]
+* Resolved issues with Purchases module.
+* Updated preferences routines.
+* Updated widget to be resizable with dynamic font sizing.
+
 _Beta 4.872b (Released 12/12/2026):_
 * Code optimizations and enhancements.
 * Improved diagnostics routines.
