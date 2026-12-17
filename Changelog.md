@@ -11,6 +11,7 @@ _Beta 4.875b (Released 12/17/2026):_
 * Improved automated in-app update functionality.
 * Overhauled core app functions.
 * Resolved force closes on fresh installs introduced in Version 4.873b.
+* Resolved installation issue introduced in Version 4.874b.
 
 _Beta 4.873b (Released 12/16/2026):_
 * Code optimizations and enhancements.
