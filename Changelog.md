@@ -7,7 +7,7 @@ These releases are limited to a small group of selected users.
 _Current alpha:_
 * Work in progress.
 
-_Beta 4.874b (Released 12/17/2026):_
+_Beta 4.875b (Released 12/17/2026):_
 * Improved automated in-app update functionality.
 * Overhauled core app functions.
 * Resolved force closes on fresh installs introduced in Version 4.873b.
